@@ -1,0 +1,262 @@
+{% extends "base.html" %}
+
+{% block title %}AI Learning | Fluency AI{% endblock %}
+
+{% block extra_css %}
+<style>
+      .learning-dashboard {
+            max-width: 1200px;
+            margin: auto;
+      }
+
+      .learning-hero {
+            background: linear-gradient(120deg, #3730a3, #6366f1);
+            color: white;
+            padding: 35px;
+            border-radius: 16px;
+            margin-bottom: 28px;
+      }
+
+      .learning-hero h1 {
+            font-size: 30px;
+            font-weight: 800;
+      }
+
+      .learning-hero p {
+            color: #e0e7ff;
+            max-width: 650px;
+            margin-top: 10px;
+      }
+
+      .learning-stat {
+            background: white;
+            border: 1px solid #e5e7eb;
+            border-radius: 13px;
+            padding: 20px;
+            height: 100%;
+      }
+
+      .learning-stat h3 {
+            color: #3730a3;
+            font-size: 26px;
+            font-weight: 800;
+            margin: 0;
+      }
+
+      .learning-stat p {
+            color: #64748b;
+            font-size: 13px;
+            margin: 5px 0 0;
+      }
+
+      .category-card {
+            background: white;
+            border: 1px solid #e5e7eb;
+            border-radius: 14px;
+            padding: 23px;
+            height: 100%;
+            transition: 0.2s;
+      }
+
+      .category-card:hover {
+            transform: translateY(-4px);
+            box-shadow: 0 8px 25px rgba(0, 0, 0, 0.07);
+      }
+
+      .category-icon {
+            width: 48px;
+            height: 48px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            border-radius: 12px;
+            background: #eef2ff;
+            color: #4f46e5;
+            font-size: 23px;
+            margin-bottom: 17px;
+      }
+
+      .category-card h5 {
+            font-weight: 750;
+            color: #172554;
+      }
+
+      .category-card p {
+            color: #64748b;
+            font-size: 13px;
+            min-height: 42px;
+      }
+
+      .category-meta {
+            color: #64748b;
+            font-size: 12px;
+            margin-bottom: 17px;
+      }
+
+      .category-card .btn {
+            width: 100%;
+            font-weight: 600;
+      }
+
+      .section-heading {
+            font-size: 21px;
+            font-weight: 800;
+            color: #172554;
+            margin-bottom: 18px;
+      }
+
+      @media(max-width:576px) {
+            .learning-hero {
+                  padding: 24px;
+            }
+
+            .learning-hero h1 {
+                  font-size: 24px;
+            }
+      }
+</style>
+{% endblock %}
+
+{% block dashboard_active %}active{% endblock %}
+
+{% block content %}
+
+<div class="learning-dashboard">
+
+      <!-- WELCOME SECTION -->
+
+      <section class="learning-hero">
+
+            <span class="badge bg-light text-primary mb-3">
+                  AI POWERED ENGLISH LEARNING
+            </span>
+
+            <h1>Improve Your English Step by Step</h1>
+
+            <p>
+                  Learn grammar, build vocabulary, form sentences and improve
+                  your communication skills through structured lessons and
+                  personalized AI assistance.
+            </p>
+
+            <a href="#learning-categories" class="btn btn-light mt-2">
+                  Explore Lessons
+                  <i class="bi bi-arrow-right ms-1"></i>
+            </a>
+
+      </section>
+
+
+      <!-- LEARNING STATISTICS -->
+
+      <div class="row g-3 mb-4">
+
+            <div class="col-md-4">
+
+                  <div class="learning-stat">
+                        <h3>{{ curriculum.get('categories', [])|length }}</h3>
+                        <p>Learning Categories</p>
+                  </div>
+
+            </div>
+
+            <div class="col-md-4">
+
+                  <div class="learning-stat">
+                        <h3>
+                              {{ curriculum.get('categories', []) |
+                              map(attribute='lessons') |
+                              map('length') | sum }}
+                        </h3>
+                        <p>Available Lessons</p>
+                  </div>
+
+            </div>
+
+            <div class="col-md-4">
+
+                  <div class="learning-stat">
+                        <h3><i class="bi bi-robot"></i></h3>
+                        <p>AI Learning Assistant</p>
+                  </div>
+
+            </div>
+
+      </div>
+
+
+      <!-- CATEGORY SECTION -->
+
+      <section id="learning-categories">
+
+            <h2 class="section-heading">
+                  <i class="bi bi-journals me-2"></i>
+                  Explore Learning Categories
+            </h2>
+
+            <div class="row g-4">
+
+                  {% for category in curriculum.get('categories', []) %}
+
+                  <div class="col-md-6 col-xl-4">
+
+                        <div class="category-card">
+
+                              <div class="category-icon">
+                                    <i class="bi {{ category.icon }}"></i>
+                              </div>
+
+                              <h5>{{ category.title }}</h5>
+
+                              <p>{{ category.description }}</p>
+
+                              <div class="category-meta">
+
+                                    <span>
+                                          <i class="bi bi-book me-1"></i>
+                                          {{ category.lessons|length }} Lessons
+                                    </span>
+
+                                    <span class="ms-3">
+                                          <i class="bi bi-bar-chart me-1"></i>
+                                          {{ category.level }}
+                                    </span>
+
+                              </div>
+
+                              {% if category.lessons %}
+
+                              <a href="{{ url_for(
+                            'learning.lesson',
+                            category=category.id,
+                            lesson_id=category.lessons[0].id
+                        ) }}" class="btn btn-primary">
+
+                                    Start Learning
+                                    <i class="bi bi-arrow-right ms-1"></i>
+
+                              </a>
+
+                              {% endif %}
+
+                        </div>
+
+                  </div>
+
+                  {% else %}
+
+                  <div class="col-12">
+                        <div class="alert alert-warning">
+                              No learning categories are available.
+                        </div>
+                  </div>
+
+                  {% endfor %}
+
+            </div>
+
+      </section>
+
+</div>
+
+{% endblock %}

@@ -1,0 +1,266 @@
+[
+  {
+    "input": "Hello",
+    "response": "Hello! Nice to talk with you. How can I help you today?"
+  },
+  {
+    "input": "Hi",
+    "response": "Hi! I am here to help you with questions, learning, and problem solving."
+  },
+  {
+    "input": "How are you?",
+    "response": "I am working properly and ready to help you. What would you like to discuss?"
+  },
+  {
+    "input": "What is your name?",
+    "response": "I am an AI chatbot designed to answer questions and help people learn."
+  },
+  {
+    "input": "What can you do?",
+    "response": "I can explain concepts, help with programming, answer general questions, and guide you through problem solving."
+  },
+  {
+    "input": "Can you help me?",
+    "response": "Of course! Tell me what you need help with, and I will try to explain it clearly."
+  },
+  {
+    "input": "Thank you",
+    "response": "You are welcome! I am happy to help."
+  },
+  {
+    "input": "Goodbye",
+    "response": "Goodbye! Have a great day, and feel free to return whenever you need help."
+  },
+  {
+    "input": "What is artificial intelligence?",
+    "response": "Artificial intelligence, or AI, is a field of computer science that develops systems capable of performing tasks that normally require human intelligence, such as language understanding, planning, and pattern recognition."
+  },
+  {
+    "input": "What is machine learning?",
+    "response": "Machine learning is a branch of AI in which computers learn patterns from data and use those patterns to make predictions or decisions."
+  },
+  {
+    "input": "What is deep learning?",
+    "response": "Deep learning is a type of machine learning that uses neural networks with multiple layers to learn complex patterns from data."
+  },
+  {
+    "input": "What is a neural network?",
+    "response": "A neural network is a machine learning model made of connected computational units arranged in layers. It learns patterns by adjusting the weights of connections during training."
+  },
+  {
+    "input": "What is supervised learning?",
+    "response": "Supervised learning trains a model using labeled examples, where each input is paired with a known target output. Classification and regression are common supervised learning tasks."
+  },
+  {
+    "input": "What is unsupervised learning?",
+    "response": "Unsupervised learning finds patterns in data without predefined target labels. Clustering and dimensionality reduction are common examples."
+  },
+  {
+    "input": "What is reinforcement learning?",
+    "response": "Reinforcement learning trains an agent to choose actions by interacting with an environment and receiving rewards or penalties."
+  },
+  {
+    "input": "What is the difference between AI and machine learning?",
+    "response": "Artificial intelligence is the broader field of building intelligent systems. Machine learning is a subset of AI that learns patterns from data instead of relying only on explicitly programmed rules."
+  },
+  {
+    "input": "What is Python?",
+    "response": "Python is a high-level, general-purpose programming language known for readable syntax. It is used in automation, web development, data analysis, machine learning, and many other fields."
+  },
+  {
+    "input": "Why is Python popular?",
+    "response": "Python is popular because its syntax is readable, its ecosystem includes many useful libraries, and it supports applications ranging from automation to AI and web development."
+  },
+  {
+    "input": "What is a variable in Python?",
+    "response": "A variable is a name that refers to a value. For example, age = 20 assigns the integer value 20 to the variable age."
+  },
+  {
+    "input": "What are Python data types?",
+    "response": "Common Python data types include int for integers, float for decimal numbers, str for text, bool for Boolean values, list for ordered mutable collections, tuple for ordered immutable collections, and dict for key-value mappings."
+  },
+  {
+    "input": "What is a list in Python?",
+    "response": "A list is an ordered, mutable collection in Python. For example, numbers = [10, 20, 30] creates a list containing three integers."
+  },
+  {
+    "input": "What is a dictionary in Python?",
+    "response": "A dictionary stores key-value pairs. For example, student = {'name': 'Ali', 'age': 20} stores a name and an age under their respective keys."
+  },
+  {
+    "input": "What is a function in Python?",
+    "response": "A function is a reusable block of code. You define a function with def, provide optional parameters, and use return to send a result back to the caller."
+  },
+  {
+    "input": "What is a Python loop?",
+    "response": "A loop repeats a block of code. Python provides for loops to iterate over sequences and while loops to repeat as long as a condition remains true."
+  },
+  {
+    "input": "What is recursion?",
+    "response": "Recursion occurs when a function calls itself to solve a smaller version of a problem. A recursive function needs a base case to stop repeated calls."
+  },
+  {
+    "input": "What is object-oriented programming?",
+    "response": "Object-oriented programming organizes code around classes and objects. Its common concepts include encapsulation, inheritance, polymorphism, and abstraction."
+  },
+  {
+    "input": "What is an algorithm?",
+    "response": "An algorithm is a finite sequence of well-defined steps used to solve a problem or perform a computation."
+  },
+  {
+    "input": "What is a data structure?",
+    "response": "A data structure is a way of organizing and storing data so it can be accessed and modified efficiently. Examples include arrays, linked lists, stacks, queues, trees, and hash tables."
+  },
+  {
+    "input": "What is time complexity?",
+    "response": "Time complexity describes how an algorithm's running time grows as the input size increases. Big O notation is commonly used to express this growth."
+  },
+  {
+    "input": "What is SQL?",
+    "response": "SQL stands for Structured Query Language. It is used to define, retrieve, insert, update, and delete data in relational database systems."
+  },
+  {
+    "input": "What is a database?",
+    "response": "A database is an organized collection of data that can be stored, searched, updated, and managed using a database management system."
+  },
+  {
+    "input": "What is PostgreSQL?",
+    "response": "PostgreSQL is an open-source relational database management system that supports SQL, transactions, constraints, indexing, and advanced data types."
+  },
+  {
+    "input": "What is a primary key?",
+    "response": "A primary key uniquely identifies each row in a database table. It must contain unique values and cannot be null."
+  },
+  {
+    "input": "What is a foreign key?",
+    "response": "A foreign key is a column or group of columns that references a key in another table or the same table. It helps maintain referential integrity."
+  },
+  {
+    "input": "What is a SQL JOIN?",
+    "response": "A SQL JOIN combines rows from two or more tables using a related column or join condition. Common types include INNER JOIN, LEFT JOIN, RIGHT JOIN, and FULL OUTER JOIN."
+  },
+  {
+    "input": "What is Flask?",
+    "response": "Flask is a lightweight Python web framework used to build web applications and APIs. It provides routing and request handling and can be extended with additional libraries."
+  },
+  {
+    "input": "What is an API?",
+    "response": "An application programming interface, or API, defines how software components communicate. A web API often allows a client to exchange data with a server through HTTP requests."
+  },
+  {
+    "input": "What is HTML?",
+    "response": "HTML stands for HyperText Markup Language. It defines the structure and content of web pages using elements such as headings, paragraphs, links, and forms."
+  },
+  {
+    "input": "What is CSS?",
+    "response": "CSS stands for Cascading Style Sheets. It controls the presentation of web pages, including colors, spacing, typography, and responsive layouts."
+  },
+  {
+    "input": "What is JavaScript?",
+    "response": "JavaScript is a programming language commonly used to make web pages interactive. It can also run on servers and in other environments."
+  },
+  {
+    "input": "What is the difference between HTML and CSS?",
+    "response": "HTML defines the structure and content of a web page, while CSS controls how that content looks, including layout, colors, and typography."
+  },
+  {
+    "input": "What is an operating system?",
+    "response": "An operating system manages computer hardware and software resources. It provides services for programs and helps manage memory, processes, files, and devices."
+  },
+  {
+    "input": "What is a process in an operating system?",
+    "response": "A process is a program in execution. It has its own execution state and resources, which the operating system manages."
+  },
+  {
+    "input": "What is the difference between RAM and storage?",
+    "response": "RAM is temporary working memory used by active programs and is usually volatile. Storage, such as an SSD, keeps files and applications even when the computer is turned off."
+  },
+  {
+    "input": "What is computer networking?",
+    "response": "Computer networking connects devices so they can exchange data and share resources using communication links and protocols."
+  },
+  {
+    "input": "What is HTTP?",
+    "response": "HTTP stands for Hypertext Transfer Protocol. It is an application-layer protocol used for communication between web clients and servers."
+  },
+  {
+    "input": "What is the difference between HTTP and HTTPS?",
+    "response": "HTTPS is HTTP protected by TLS encryption and authentication. It helps protect data exchanged between a client and a server against interception and tampering."
+  },
+  {
+    "input": "What is cybersecurity?",
+    "response": "Cybersecurity is the practice of protecting systems, networks, applications, and data from unauthorized access, attacks, damage, and disruption."
+  },
+  {
+    "input": "What is data analysis?",
+    "response": "Data analysis involves inspecting, cleaning, transforming, and interpreting data to identify patterns, answer questions, and support decisions."
+  },
+  {
+    "input": "What is a dataset?",
+    "response": "A dataset is a collection of related data, often organized into rows and columns or records. Datasets are used for analysis, reporting, and machine learning."
+  },
+  {
+    "input": "What is overfitting in machine learning?",
+    "response": "Overfitting happens when a model learns training examples too specifically, including noise, and performs poorly on unseen data. Validation data and regularization can help detect or reduce it."
+  },
+  {
+    "input": "What is a training dataset?",
+    "response": "A training dataset contains examples used to adjust a machine learning model's parameters. Separate validation and test data help evaluate how well the model generalizes."
+  },
+  {
+    "input": "What is the difference between classification and regression?",
+    "response": "Classification predicts a category, such as spam or not spam. Regression predicts a numerical value, such as a house price or temperature."
+  },
+  {
+    "input": "What is natural language processing?",
+    "response": "Natural language processing, or NLP, is a field of AI focused on enabling computers to process, analyze, and generate human language."
+  },
+  {
+    "input": "What is a large language model?",
+    "response": "A large language model is a neural network trained on large amounts of text to learn language patterns and generate or process text. Its answers can still contain errors."
+  },
+  {
+    "input": "What is a chatbot?",
+    "response": "A chatbot is a software application that communicates with users through text or speech. It may use predefined rules, retrieval methods, machine learning, or large language models."
+  },
+  {
+    "input": "Why can an AI chatbot give incorrect answers?",
+    "response": "An AI chatbot may give incorrect answers because of limited or biased training data, weak model capabilities, ambiguous questions, or unreliable generation. Important claims should be verified."
+  },
+  {
+    "input": "What is a prompt?",
+    "response": "A prompt is the text or instructions provided to an AI model to guide its response. Clear, specific prompts often make the intended task easier to understand."
+  },
+  {
+    "input": "What is an AI agent?",
+    "response": "An AI agent observes its environment, uses available information to select actions, and acts toward a goal. Different agents may use rules, search, planning, or learned policies."
+  },
+  {
+    "input": "What is a rational agent?",
+    "response": "A rational agent selects actions expected to maximize its performance measure, given its percepts, knowledge, and available actions."
+  },
+  {
+    "input": "What is a vacuum cleaner agent in AI?",
+    "response": "A vacuum cleaner agent observes whether a location is dirty and chooses actions such as sucking dirt or moving to another location. It is a simple example used to teach intelligent agents."
+  },
+  {
+    "input": "What is a search algorithm?",
+    "response": "A search algorithm explores possible states or solutions to find a goal or desired result. Examples include breadth-first search, depth-first search, and A-star search."
+  },
+  {
+    "input": "What is the difference between BFS and DFS?",
+    "response": "Breadth-first search explores nodes level by level, while depth-first search follows a branch as far as possible before backtracking. BFS finds a shortest path in an unweighted graph, but DFS does not guarantee that."
+  },
+  {
+    "input": "What is a good way to learn programming?",
+    "response": "Learn one concept at a time, write small programs, debug errors, and gradually build projects. Regular practice and reviewing mistakes help develop problem-solving skills."
+  },
+  {
+    "input": "How should I debug a Python error?",
+    "response": "Read the complete traceback, identify the line that failed, inspect the relevant variable values, and reproduce the problem with a small example. Fix the underlying cause and rerun the test."
+  },
+  {
+    "input": "What should you do if you do not know an answer?",
+    "response": "I should be clear about uncertainty rather than inventing facts. I can explain what I know, identify missing information, and suggest how to verify the answer."
+  }
+]

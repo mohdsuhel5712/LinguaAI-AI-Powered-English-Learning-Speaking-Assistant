@@ -1,0 +1,296 @@
+
+{
+  "category": "daily_english",
+  "category_title": "Daily English",
+  "description": "Learn practical English for everyday conversations and real-life situations.",
+  "lessons": [
+    {
+      "id": "greetings_introductions",
+      "title": "Greetings and Introductions",
+      "level": "Beginner",
+      "objectives": [
+        "Learn common greetings.",
+        "Introduce yourself in English.",
+        "Ask and answer basic personal questions."
+      ],
+      "sections": [
+        {
+          "heading": "Common Greetings",
+          "content": "Greetings are words or expressions used when meeting or welcoming someone.",
+          "examples": ["Good morning.", "Good afternoon.", "Good evening.", "Hello!", "How are you?"]
+        },
+        {
+          "heading": "Introducing Yourself",
+          "content": "You can introduce yourself by sharing your name, hometown, education or profession.",
+          "examples": ["My name is Suhel.", "I am from Lucknow.", "I am a student.", "I am learning English."]
+        },
+        {
+          "heading": "Asking About Others",
+          "content": "Use simple questions to learn about another person.",
+          "examples": ["What is your name?", "Where are you from?", "What do you do?", "How are you?"]
+        },
+        {
+          "heading": "Example Conversation",
+          "content": "A short conversation helps you practice greetings and introductions.",
+          "examples": ["A: Hello! How are you?", "B: I am fine, thank you. How about you?", "A: I am good. What is your name?", "B: My name is Rahul."]
+        }
+      ],
+      "practice": [
+        {
+          "question": "Which expression is commonly used when meeting someone in the morning?",
+          "type": "multiple_choice",
+          "options": ["Good night", "Good morning", "Goodbye", "See you later"],
+          "answer": "Good morning",
+          "explanation": "Good morning is a greeting commonly used in the morning."
+        },
+        {
+          "question": "Complete your introduction: My name ____ Rahul.",
+          "type": "multiple_choice",
+          "options": ["am", "are", "is", "be"],
+          "answer": "is",
+          "explanation": "Use is in the expression 'My name is Rahul.'"
+        }
+      ]
+    },
+    {
+      "id": "daily_routines",
+      "title": "Talking About Daily Routines",
+      "level": "Beginner",
+      "objectives": [
+        "Describe daily activities.",
+        "Use the simple present tense.",
+        "Talk about time and routine."
+      ],
+      "sections": [
+        {
+          "heading": "What is a Daily Routine?",
+          "content": "A daily routine is a set of activities that someone regularly performs.",
+          "examples": ["Wake up", "Brush my teeth", "Take a shower", "Have breakfast", "Go to college"]
+        },
+        {
+          "heading": "Describing Your Routine",
+          "content": "Use the simple present tense to describe habits and regular activities.",
+          "examples": ["I wake up at 6 AM.", "I have breakfast at 8 AM.", "I attend my classes.", "I study in the evening."]
+        },
+        {
+          "heading": "Using Time Expressions",
+          "content": "Time expressions help explain when an activity happens.",
+          "examples": ["In the morning", "In the afternoon", "In the evening", "At night", "Every day"]
+        },
+        {
+          "heading": "Example Routine",
+          "content": "You can connect activities to describe your complete daily routine.",
+          "examples": ["I wake up early.", "Then I brush my teeth.", "After that, I have breakfast.", "Finally, I go to college."]
+        }
+      ],
+      "practice": [
+        {
+          "question": "Choose the correct sentence about a daily habit.",
+          "type": "multiple_choice",
+          "options": ["I wakes up early.", "I wake up early.", "I waking up early.", "I woke up every day."],
+          "answer": "I wake up early.",
+          "explanation": "Use the base verb wake with I in the simple present tense."
+        },
+        {
+          "question": "Complete: I have breakfast ____ the morning.",
+          "type": "multiple_choice",
+          "options": ["On", "At", "In", "By"],
+          "answer": "In",
+          "explanation": "The usual expression is 'in the morning'."
+        }
+      ]
+    },
+    {
+      "id": "asking_directions",
+      "title": "Asking for Directions",
+      "level": "Beginner",
+      "objectives": [
+        "Ask for directions politely.",
+        "Understand common direction expressions.",
+        "Explain how to reach a place."
+      ],
+      "sections": [
+        {
+          "heading": "Asking for Directions",
+          "content": "Use polite questions when you need help finding a location.",
+          "examples": ["Excuse me, where is the railway station?", "How can I get to the bus stop?", "Could you show me the way to the hospital?"]
+        },
+        {
+          "heading": "Common Direction Words",
+          "content": "Direction words help people understand where to go.",
+          "examples": ["Left", "Right", "Straight ahead", "Behind", "Next to", "Opposite"]
+        },
+        {
+          "heading": "Giving Directions",
+          "content": "Use clear instructions to guide someone to a place.",
+          "examples": ["Go straight.", "Turn left at the crossing.", "Turn right after the bank.", "The shop is next to the school."]
+        },
+        {
+          "heading": "Example Conversation",
+          "content": "Practice asking and giving directions in a real-life situation.",
+          "examples": ["A: Excuse me, where is the bank?", "B: Go straight and turn left.", "A: Is it far from here?", "B: No, it is near the market."]
+        }
+      ],
+      "practice": [
+        {
+          "question": "Which expression politely starts a request for directions?",
+          "type": "multiple_choice",
+          "options": ["Move away", "Excuse me", "Go now", "Stop talking"],
+          "answer": "Excuse me",
+          "explanation": "Excuse me is a polite way to get someone's attention."
+        },
+        {
+          "question": "What does 'turn left' mean?",
+          "type": "multiple_choice",
+          "options": ["Move straight", "Turn to the left side", "Turn to the right side", "Go backward"],
+          "answer": "Turn to the left side",
+          "explanation": "Turn left means change direction towards the left."
+        }
+      ]
+    },
+    {
+      "id": "shopping_conversations",
+      "title": "Shopping Conversations",
+      "level": "Beginner",
+      "objectives": [
+        "Ask about prices.",
+        "Request products politely.",
+        "Understand common shopping expressions."
+      ],
+      "sections": [
+        {
+          "heading": "Common Shopping Expressions",
+          "content": "Use simple expressions when looking for products in a shop.",
+          "examples": ["How much is this?", "Do you have another size?", "Can I see that item?", "I am just looking, thank you."]
+        },
+        {
+          "heading": "Asking About Prices",
+          "content": "Use questions to ask about the price of a product.",
+          "examples": ["How much does this shirt cost?", "What is the price of this bag?", "Is there any discount?"]
+        },
+        {
+          "heading": "Requesting Products",
+          "content": "Use polite expressions when asking for a product.",
+          "examples": ["I would like this shirt.", "Could you show me a larger size?", "Can I try this on?"]
+        },
+        {
+          "heading": "Example Conversation",
+          "content": "Practice a conversation between a customer and a shopkeeper.",
+          "examples": ["Customer: How much is this shirt?", "Shopkeeper: It is 800 rupees.", "Customer: Do you have a smaller size?", "Shopkeeper: Yes, here you are."]
+        }
+      ],
+      "practice": [
+        {
+          "question": "Which question asks about the price?",
+          "type": "multiple_choice",
+          "options": ["Where do you live?", "How much is this?", "What is your name?", "How are you?"],
+          "answer": "How much is this?",
+          "explanation": "How much is this? is used to ask about a price."
+        },
+        {
+          "question": "Choose the most polite shopping request.",
+          "type": "multiple_choice",
+          "options": ["Give me shirt.", "I want now.", "Could you show me this shirt, please?", "Bring it quickly."],
+          "answer": "Could you show me this shirt, please?",
+          "explanation": "Could you and please make the request more polite."
+        }
+      ]
+    },
+    {
+      "id": "food_restaurant",
+      "title": "Food and Restaurant English",
+      "level": "Beginner",
+      "objectives": [
+        "Order food in a restaurant.",
+        "Ask about menu items.",
+        "Communicate politely with restaurant staff."
+      ],
+      "sections": [
+        {
+          "heading": "Restaurant Vocabulary",
+          "content": "Learn common words used when visiting a restaurant.",
+          "examples": ["Menu", "Waiter", "Table", "Order", "Bill", "Breakfast", "Lunch", "Dinner"]
+        },
+        {
+          "heading": "Ordering Food",
+          "content": "Use polite expressions to order food and drinks.",
+          "examples": ["I would like a cup of tea.", "Can I see the menu, please?", "I would like to order rice and vegetables.", "Could we have some water?"]
+        },
+        {
+          "heading": "Asking Questions",
+          "content": "Ask questions about food, ingredients and availability.",
+          "examples": ["What do you recommend?", "Does this dish contain milk?", "Is this available today?"]
+        },
+        {
+          "heading": "Example Conversation",
+          "content": "Practice a conversation between a customer and a waiter.",
+          "examples": ["Waiter: Are you ready to order?", "Customer: Yes, I would like a vegetable sandwich.", "Waiter: Anything to drink?", "Customer: A glass of water, please."]
+        }
+      ],
+      "practice": [
+        {
+          "question": "What do you ask for when you want to see available food items?",
+          "type": "multiple_choice",
+          "options": ["Bill", "Menu", "Ticket", "Receipt"],
+          "answer": "Menu",
+          "explanation": "A menu lists the food and drinks available."
+        },
+        {
+          "question": "Choose the polite way to order food.",
+          "type": "multiple_choice",
+          "options": ["Give food.", "I want food now.", "I would like a sandwich, please.", "Bring sandwich."],
+          "answer": "I would like a sandwich, please.",
+          "explanation": "This is a polite way to place an order."
+        }
+      ]
+    },
+    {
+      "id": "phone_conversations",
+      "title": "Phone Conversations",
+      "level": "Beginner",
+      "objectives": [
+        "Start and end phone conversations.",
+        "Ask to speak to someone.",
+        "Take and leave simple messages."
+      ],
+      "sections": [
+        {
+          "heading": "Starting a Phone Call",
+          "content": "Begin a phone conversation with a greeting and a polite introduction.",
+          "examples": ["Hello, this is Rahul speaking.", "Good morning. May I speak to Amit?", "Hello, am I speaking to Priya?"]
+        },
+        {
+          "heading": "Asking Someone to Wait",
+          "content": "Use polite expressions when you need someone to wait.",
+          "examples": ["Please hold on for a moment.", "Could you wait for a minute?", "I will connect you."]
+        },
+        {
+          "heading": "Leaving a Message",
+          "content": "If someone is unavailable, you can leave a short message.",
+          "examples": ["Could you please tell him I called?", "Please ask her to call me back.", "I will call again later."]
+        },
+        {
+          "heading": "Ending a Phone Call",
+          "content": "End the conversation politely.",
+          "examples": ["Thank you for your time.", "It was nice talking to you.", "Goodbye. Have a nice day."]
+        }
+      ],
+      "practice": [
+        {
+          "question": "Which expression is suitable for asking to speak to someone?",
+          "type": "multiple_choice",
+          "options": ["Give me your phone.", "May I speak to Amit?", "Call me now.", "Who are you?"],
+          "answer": "May I speak to Amit?",
+          "explanation": "May I speak to Amit? is a polite phone expression."
+        },
+        {
+          "question": "What can you say when ending a phone call?",
+          "type": "multiple_choice",
+          "options": ["Wait here.", "Goodbye. Have a nice day.", "Who is this?", "Hold on."],
+          "answer": "Goodbye. Have a nice day.",
+          "explanation": "This is a polite way to end a conversation."
+        }
+      ]
+    }
+  ]
+}

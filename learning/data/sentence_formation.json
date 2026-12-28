@@ -1,0 +1,291 @@
+
+{
+  "category": "sentence_formation",
+  "category_title": "Sentence Formation",
+  "description": "Learn how to build correct English sentences and communicate your thoughts clearly.",
+  "lessons": [
+    {
+      "id": "subject_verb_object",
+      "title": "Subject, Verb and Object",
+      "level": "Beginner",
+      "objectives": [
+        "Understand subject, verb and object.",
+        "Recognize the parts of a sentence.",
+        "Create basic SVO sentences."
+      ],
+      "sections": [
+        {
+          "heading": "Subject",
+          "content": "The subject tells us who or what performs an action or what the sentence is about.",
+          "examples": ["Riya reads a book. - Riya is the subject.", "The dog runs. - The dog is the subject."]
+        },
+        {
+          "heading": "Verb",
+          "content": "A verb describes an action or state.",
+          "examples": ["I play cricket. - play is the verb.", "She is happy. - is is the verb."]
+        },
+        {
+          "heading": "Object",
+          "content": "An object receives the action of a verb. Some sentences do not require an object.",
+          "examples": ["I eat an apple. - an apple is the object.", "He reads books. - books is the object."]
+        },
+        {
+          "heading": "SVO Sentence Pattern",
+          "content": "A common English sentence pattern is Subject + Verb + Object.",
+          "examples": ["She writes a letter.", "They watch television.", "I learn English."]
+        }
+      ],
+      "practice": [
+        {
+          "question": "Identify the subject: Rahul plays football.",
+          "type": "multiple_choice",
+          "options": ["Rahul", "Plays", "Football", "None"],
+          "answer": "Rahul",
+          "explanation": "Rahul is the person performing the action."
+        },
+        {
+          "question": "Identify the object: She drinks water.",
+          "type": "multiple_choice",
+          "options": ["She", "Drinks", "Water", "None"],
+          "answer": "Water",
+          "explanation": "Water receives the action of drinking."
+        }
+      ]
+    },
+    {
+      "id": "positive_sentences",
+      "title": "Positive Sentences",
+      "level": "Beginner",
+      "objectives": [
+        "Understand affirmative sentences.",
+        "Learn basic sentence patterns.",
+        "Write positive sentences correctly."
+      ],
+      "sections": [
+        {
+          "heading": "What is a Positive Sentence?",
+          "content": "A positive or affirmative sentence expresses a statement or fact without making it negative.",
+          "examples": ["I am a student.", "She likes music.", "They play cricket."]
+        },
+        {
+          "heading": "Basic Structure",
+          "content": "A basic positive sentence usually follows Subject + Verb + other information.",
+          "examples": ["I read books.", "He works in an office.", "We learn English."]
+        },
+        {
+          "heading": "Using Is, Am and Are",
+          "content": "Use am with I, is with he, she or it, and are with you, we or they.",
+          "examples": ["I am happy.", "She is intelligent.", "They are students."]
+        }
+      ],
+      "practice": [
+        {
+          "question": "Choose the correct sentence.",
+          "type": "multiple_choice",
+          "options": ["She happy is.", "She is happy.", "Is she happy.", "Happy she is?"],
+          "answer": "She is happy.",
+          "explanation": "The correct structure is Subject + is + adjective."
+        },
+        {
+          "question": "Complete the sentence: They ____ students.",
+          "type": "multiple_choice",
+          "options": ["Am", "Is", "Are", "Be"],
+          "answer": "Are",
+          "explanation": "Are is used with they."
+        }
+      ]
+    },
+    {
+      "id": "negative_sentences",
+      "title": "Negative Sentences",
+      "level": "Beginner",
+      "objectives": [
+        "Understand negative sentences.",
+        "Learn how to use not and do not.",
+        "Convert positive sentences into negative sentences."
+      ],
+      "sections": [
+        {
+          "heading": "What is a Negative Sentence?",
+          "content": "A negative sentence expresses denial or says that something is not true.",
+          "examples": ["I am not tired.", "She does not play tennis.", "They are not ready."]
+        },
+        {
+          "heading": "Using Is Not, Am Not and Are Not",
+          "content": "Use not after am, is or are to form negative sentences.",
+          "examples": ["I am not busy.", "He is not here.", "We are not late."]
+        },
+        {
+          "heading": "Using Do Not and Does Not",
+          "content": "Use do not with I, you, we and they. Use does not with he, she and it. Use the base form of the main verb after these expressions.",
+          "examples": ["I do not like tea.", "She does not eat meat.", "They do not work here."]
+        },
+        {
+          "heading": "Changing Positive to Negative",
+          "content": "A positive sentence can often be changed into a negative sentence by adding the appropriate negative form.",
+          "examples": ["I play cricket. - I do not play cricket.", "He is happy. - He is not happy."]
+        }
+      ],
+      "practice": [
+        {
+          "question": "Choose the correct negative sentence.",
+          "type": "multiple_choice",
+          "options": ["She do not sing.", "She does not sing.", "She not sings.", "She does not sings."],
+          "answer": "She does not sing.",
+          "explanation": "Use does not with she and the base form sing."
+        },
+        {
+          "question": "Complete: I ____ understand this question.",
+          "type": "multiple_choice",
+          "options": ["Does not", "Do not", "Is not", "Are not"],
+          "answer": "Do not",
+          "explanation": "Use do not with I."
+        }
+      ]
+    },
+    {
+      "id": "yes_no_questions",
+      "title": "Yes/No Questions",
+      "level": "Beginner",
+      "objectives": [
+        "Learn how to ask yes/no questions.",
+        "Understand question word order.",
+        "Practice short answers."
+      ],
+      "sections": [
+        {
+          "heading": "What are Yes/No Questions?",
+          "content": "These questions can usually be answered with yes or no.",
+          "examples": ["Are you a student?", "Do you like English?", "Is she your friend?"]
+        },
+        {
+          "heading": "Questions with Is, Am and Are",
+          "content": "Place am, is or are before the subject to form a question.",
+          "examples": ["You are ready. - Are you ready?", "She is happy. - Is she happy?"]
+        },
+        {
+          "heading": "Questions with Do and Does",
+          "content": "Use do or does before the subject for simple present questions. Use the base form of the main verb.",
+          "examples": ["You play cricket. - Do you play cricket?", "He works here. - Does he work here?"]
+        },
+        {
+          "heading": "Short Answers",
+          "content": "Answer yes/no questions using the appropriate helping verb.",
+          "examples": ["Do you study? - Yes, I do.", "Is he ready? - No, he is not."]
+        }
+      ],
+      "practice": [
+        {
+          "question": "Choose the correct question.",
+          "type": "multiple_choice",
+          "options": ["You are happy?", "Are you happy?", "Happy are you?", "You happy are?"],
+          "answer": "Are you happy?",
+          "explanation": "Place are before the subject you."
+        },
+        {
+          "question": "Complete: ____ she speak English?",
+          "type": "multiple_choice",
+          "options": ["Do", "Does", "Is", "Are"],
+          "answer": "Does",
+          "explanation": "Use does with she in simple present questions."
+        }
+      ]
+    },
+    {
+      "id": "wh_questions",
+      "title": "WH Questions",
+      "level": "Beginner",
+      "objectives": [
+        "Understand WH question words.",
+        "Ask questions to get specific information.",
+        "Use correct question structures."
+      ],
+      "sections": [
+        {
+          "heading": "What are WH Questions?",
+          "content": "WH questions ask for specific information rather than a simple yes or no answer.",
+          "examples": ["What is your name?", "Where do you live?", "Why are you learning English?"]
+        },
+        {
+          "heading": "Common WH Words",
+          "content": "What asks about things, where asks about places, when asks about time, who asks about people, why asks about reasons, and which asks about choices.",
+          "examples": ["What - What is this?", "Where - Where is your school?", "When - When will you come?", "Who - Who is your teacher?", "Why - Why are you late?", "Which - Which book do you want?"]
+        },
+        {
+          "heading": "How Questions",
+          "content": "How is used to ask about manner, condition, quantity or degree.",
+          "examples": ["How are you?", "How do you travel?", "How many books do you have?"]
+        },
+        {
+          "heading": "Question Structure",
+          "content": "A common structure is WH word + helping verb + subject + main verb. The exact structure depends on the tense and question.",
+          "examples": ["Where do you live?", "What are you doing?", "Why did she leave?"]
+        }
+      ],
+      "practice": [
+        {
+          "question": "Which WH word asks about a place?",
+          "type": "multiple_choice",
+          "options": ["Who", "Where", "Why", "When"],
+          "answer": "Where",
+          "explanation": "Where is used to ask about a place or location."
+        },
+        {
+          "question": "Complete: ____ are you learning English?",
+          "type": "multiple_choice",
+          "options": ["Who", "Where", "Why", "When"],
+          "answer": "Why",
+          "explanation": "Why asks for a reason."
+        }
+      ]
+    },
+    {
+      "id": "sentence_patterns",
+      "title": "Common Sentence Patterns",
+      "level": "Beginner",
+      "objectives": [
+        "Understand common English sentence patterns.",
+        "Practice making sentences in different structures.",
+        "Improve sentence formation."
+      ],
+      "sections": [
+        {
+          "heading": "Subject + Verb (SV)",
+          "content": "Some sentences need only a subject and a verb to express a complete thought.",
+          "examples": ["Birds fly.", "Children laugh.", "He sleeps."]
+        },
+        {
+          "heading": "Subject + Verb + Object (SVO)",
+          "content": "This pattern contains a subject, an action and an object receiving that action.",
+          "examples": ["I read books.", "She cooks food.", "They play football."]
+        },
+        {
+          "heading": "Subject + Verb + Complement",
+          "content": "A complement provides additional information about the subject.",
+          "examples": ["He is a doctor.", "She looks beautiful.", "They are happy."]
+        },
+        {
+          "heading": "Using Patterns in Daily English",
+          "content": "Practice different sentence patterns to express actions, descriptions and information.",
+          "examples": ["I work every day.", "My brother is a teacher.", "We enjoy learning English."]
+        }
+      ],
+      "practice": [
+        {
+          "question": "Identify the pattern: The baby sleeps.",
+          "type": "multiple_choice",
+          "options": ["SVO", "SV", "SVC", "OSV"],
+          "answer": "SV",
+          "explanation": "The sentence has a subject (baby) and a verb (sleeps)."
+        },
+        {
+          "question": "Which sentence follows the SVO pattern?",
+          "type": "multiple_choice",
+          "options": ["Birds fly.", "She is happy.", "I play cricket.", "He sleeps."],
+          "answer": "I play cricket.",
+          "explanation": "I is the subject, play is the verb and cricket is the object."
+        }
+      ]
+    }
+  ]
+}

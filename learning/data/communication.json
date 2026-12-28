@@ -1,0 +1,296 @@
+
+{
+  "category": "communication",
+  "category_title": "English Communication",
+  "description": "Develop practical communication skills for social, academic and professional situations.",
+  "lessons": [
+    {
+      "id": "starting_conversations",
+      "title": "Starting Conversations",
+      "level": "Beginner",
+      "objectives": [
+        "Start conversations confidently.",
+        "Use suitable conversation starters.",
+        "Continue conversations with relevant questions."
+      ],
+      "sections": [
+        {
+          "heading": "What is a Conversation?",
+          "content": "A conversation is an exchange of information, ideas or feelings between two or more people.",
+          "examples": ["Hello! How are you?", "What do you do?", "How was your day?"]
+        },
+        {
+          "heading": "Conversation Starters",
+          "content": "Conversation starters help you begin talking with someone in a friendly way.",
+          "examples": ["Hi! Nice to meet you.", "Where are you from?", "What are your hobbies?", "How is your work going?"]
+        },
+        {
+          "heading": "Keeping a Conversation Going",
+          "content": "Listen carefully, respond to the other person and ask related questions to continue the conversation.",
+          "examples": ["That sounds interesting.", "Can you tell me more?", "Really? How did that happen?", "What happened next?"]
+        },
+        {
+          "heading": "Example Conversation",
+          "content": "Practice a friendly conversation between two people meeting for the first time.",
+          "examples": ["A: Hi! I am Rahul. What is your name?", "B: Hello! My name is Amit.", "A: Nice to meet you. Where are you from?", "B: I am from Lucknow. What about you?"]
+        }
+      ],
+      "practice": [
+        {
+          "question": "Which is a suitable way to start a friendly conversation?",
+          "type": "multiple_choice",
+          "options": ["Why are you here?", "Hi! Nice to meet you.", "Go away.", "Stop talking."],
+          "answer": "Hi! Nice to meet you.",
+          "explanation": "It is a polite and friendly conversation starter."
+        },
+        {
+          "question": "What can you say to encourage someone to continue speaking?",
+          "type": "multiple_choice",
+          "options": ["Be quiet.", "Can you tell me more?", "I do not care.", "Leave now."],
+          "answer": "Can you tell me more?",
+          "explanation": "This expression shows interest and encourages further conversation."
+        }
+      ]
+    },
+    {
+      "id": "expressing_opinions",
+      "title": "Expressing Opinions",
+      "level": "Intermediate",
+      "objectives": [
+        "Express personal opinions clearly.",
+        "Agree and disagree politely.",
+        "Support opinions with reasons."
+      ],
+      "sections": [
+        {
+          "heading": "What is an Opinion?",
+          "content": "An opinion is a personal belief, idea or judgment about a particular topic.",
+          "examples": ["I think English is important.", "In my opinion, reading is useful.", "I believe practice improves communication."]
+        },
+        {
+          "heading": "Expressing Your Opinion",
+          "content": "Use expressions that clearly introduce your point of view.",
+          "examples": ["I think that...", "In my opinion...", "From my point of view...", "I believe that..."]
+        },
+        {
+          "heading": "Agreeing Politely",
+          "content": "Use polite expressions to show that you have the same opinion as another person.",
+          "examples": ["I completely agree.", "That is a good point.", "You are absolutely right.", "I feel the same way."]
+        },
+        {
+          "heading": "Disagreeing Politely",
+          "content": "You can express a different opinion respectfully without offending another person.",
+          "examples": ["I understand your point, but...", "I see it differently.", "I am not sure I agree.", "That is interesting, although I think..."]
+        }
+      ],
+      "practice": [
+        {
+          "question": "Which expression introduces a personal opinion?",
+          "type": "multiple_choice",
+          "options": ["I think that...", "Go away.", "Be quiet.", "Never mind."],
+          "answer": "I think that...",
+          "explanation": "I think that is a common way to introduce an opinion."
+        },
+        {
+          "question": "Choose a polite way to disagree.",
+          "type": "multiple_choice",
+          "options": ["You are completely wrong.", "That is stupid.", "I understand your point, but I see it differently.", "Stop talking."],
+          "answer": "I understand your point, but I see it differently.",
+          "explanation": "This expression communicates disagreement respectfully."
+        }
+      ]
+    },
+    {
+      "id": "asking_clarification",
+      "title": "Asking Questions and Clarification",
+      "level": "Beginner",
+      "objectives": [
+        "Ask clear questions.",
+        "Request repetition or clarification.",
+        "Confirm information during conversations."
+      ],
+      "sections": [
+        {
+          "heading": "Why Ask for Clarification?",
+          "content": "Clarification means asking someone to explain or repeat something when you do not understand it.",
+          "examples": ["Could you explain that again?", "What do you mean by that?", "Could you please repeat the question?"]
+        },
+        {
+          "heading": "Asking for Repetition",
+          "content": "Use polite expressions when you cannot hear or understand someone's words.",
+          "examples": ["Sorry, could you repeat that?", "Would you mind speaking more slowly?", "I did not catch that."]
+        },
+        {
+          "heading": "Confirming Information",
+          "content": "Repeat or summarize important information to make sure you have understood correctly.",
+          "examples": ["Do you mean that the meeting starts at 10?", "So, we need to submit the report today?", "Have I understood correctly?"]
+        },
+        {
+          "heading": "Example Conversation",
+          "content": "Practice asking someone to clarify an instruction.",
+          "examples": ["A: Please submit the assignment by Friday.", "B: Sorry, could you repeat the deadline?", "A: The deadline is Friday.", "B: Thank you for clarifying."]
+        }
+      ],
+      "practice": [
+        {
+          "question": "What should you say when you do not understand something?",
+          "type": "multiple_choice",
+          "options": ["I do not care.", "Could you explain that again?", "Stop speaking.", "Go away."],
+          "answer": "Could you explain that again?",
+          "explanation": "This is a polite request for clarification."
+        },
+        {
+          "question": "Which expression confirms information?",
+          "type": "multiple_choice",
+          "options": ["Do you mean that the meeting is tomorrow?", "Leave now.", "I refuse.", "Be quiet."],
+          "answer": "Do you mean that the meeting is tomorrow?",
+          "explanation": "This question checks whether your understanding is correct."
+        }
+      ]
+    },
+    {
+      "id": "polite_requests",
+      "title": "Polite Requests and Responses",
+      "level": "Beginner",
+      "objectives": [
+        "Make polite requests.",
+        "Respond appropriately to requests.",
+        "Use modal verbs in everyday communication."
+      ],
+      "sections": [
+        {
+          "heading": "What is a Polite Request?",
+          "content": "A polite request asks someone to do something in a respectful manner.",
+          "examples": ["Could you help me, please?", "Would you open the window?", "Can I borrow your pen?"]
+        },
+        {
+          "heading": "Using Could, Would and Can",
+          "content": "Could and would are commonly used for polite requests. Can is also used in everyday informal situations.",
+          "examples": ["Could you explain this?", "Would you please wait?", "Can you send me the file?"]
+        },
+        {
+          "heading": "Accepting Requests",
+          "content": "Respond positively when you are willing and able to help.",
+          "examples": ["Of course!", "Certainly.", "Sure, I would be happy to help.", "No problem."]
+        },
+        {
+          "heading": "Declining Requests Politely",
+          "content": "When you cannot help, explain politely and, if possible, offer an alternative.",
+          "examples": ["I am sorry, I cannot right now.", "I would love to help, but I am busy.", "Could I help you later?"]
+        }
+      ],
+      "practice": [
+        {
+          "question": "Which is the most polite request?",
+          "type": "multiple_choice",
+          "options": ["Give me your book.", "Could you lend me your book, please?", "Give it now.", "I need your book."],
+          "answer": "Could you lend me your book, please?",
+          "explanation": "Could you and please make the request polite."
+        },
+        {
+          "question": "Which response politely accepts an offer to help?",
+          "type": "multiple_choice",
+          "options": ["No, go away.", "Of course, I would be happy to help.", "Stop asking.", "Never."],
+          "answer": "Of course, I would be happy to help.",
+          "explanation": "This response shows willingness to help."
+        }
+      ]
+    },
+    {
+      "id": "group_discussions",
+      "title": "Group Discussions",
+      "level": "Intermediate",
+      "objectives": [
+        "Participate confidently in group discussions.",
+        "Present and support ideas.",
+        "Respect different viewpoints."
+      ],
+      "sections": [
+        {
+          "heading": "What is a Group Discussion?",
+          "content": "A group discussion is a conversation where several people exchange ideas about a particular topic.",
+          "examples": ["Education and technology", "Importance of communication skills", "Online learning versus classroom learning"]
+        },
+        {
+          "heading": "Starting a Discussion",
+          "content": "Begin by introducing the topic or presenting your initial viewpoint.",
+          "examples": ["I would like to start by saying...", "Today, I want to discuss...", "In my opinion, this topic is important because..."]
+        },
+        {
+          "heading": "Adding Your Ideas",
+          "content": "Build on existing points and provide examples to support your arguments.",
+          "examples": ["I would like to add something.", "Another important point is...", "For example...", "I would also like to mention..."]
+        },
+        {
+          "heading": "Respecting Others",
+          "content": "Listen to other participants and respond respectfully, even when you disagree.",
+          "examples": ["I respect your opinion.", "That is an interesting point.", "I agree partly, but...", "Let us consider another perspective."]
+        }
+      ],
+      "practice": [
+        {
+          "question": "Which expression is suitable for adding an idea to a discussion?",
+          "type": "multiple_choice",
+          "options": ["I would like to add something.", "Stop speaking.", "You know nothing.", "Leave the room."],
+          "answer": "I would like to add something.",
+          "explanation": "This expression politely introduces an additional point."
+        },
+        {
+          "question": "What should you do when another participant is speaking?",
+          "type": "multiple_choice",
+          "options": ["Interrupt continuously.", "Listen carefully and respect their viewpoint.", "Ignore them.", "Change the topic immediately."],
+          "answer": "Listen carefully and respect their viewpoint.",
+          "explanation": "Active listening is important in effective group discussions."
+        }
+      ]
+    },
+    {
+      "id": "workplace_communication",
+      "title": "Workplace Communication",
+      "level": "Intermediate",
+      "objectives": [
+        "Communicate professionally at work.",
+        "Write and respond to common workplace messages.",
+        "Participate in meetings and interviews."
+      ],
+      "sections": [
+        {
+          "heading": "Professional Communication",
+          "content": "Workplace communication involves sharing information clearly and respectfully with colleagues, managers and clients.",
+          "examples": ["Good morning, everyone.", "Could you please share the report?", "Thank you for your support."]
+        },
+        {
+          "heading": "Workplace Expressions",
+          "content": "Use professional expressions when discussing tasks, deadlines and responsibilities.",
+          "examples": ["I will complete this task today.", "Could you clarify the requirements?", "I have completed the assigned work.", "I will keep you updated."]
+        },
+        {
+          "heading": "Communication in Meetings",
+          "content": "Participate in meetings by sharing updates, asking questions and responding to suggestions.",
+          "examples": ["I would like to share an update.", "May I ask a question?", "I agree with this approach.", "Let us discuss the next steps."]
+        },
+        {
+          "heading": "Interview Communication",
+          "content": "Use clear and structured answers when introducing yourself and discussing your skills during an interview.",
+          "examples": ["Thank you for giving me this opportunity.", "I am currently pursuing my degree.", "My main technical skills include Python and Django.", "I am interested in learning and improving."]
+        }
+      ],
+      "practice": [
+        {
+          "question": "Which expression is appropriate in a professional email or message?",
+          "type": "multiple_choice",
+          "options": ["Send it now!", "Could you please share the report?", "Why are you so slow?", "Do it quickly."],
+          "answer": "Could you please share the report?",
+          "explanation": "This expression is clear and professional."
+        },
+        {
+          "question": "What is a suitable way to ask for clarification at work?",
+          "type": "multiple_choice",
+          "options": ["I do not care.", "Could you clarify the requirements?", "That makes no sense.", "I will ignore it."],
+          "answer": "Could you clarify the requirements?",
+          "explanation": "This is a respectful way to ask for more information."
+        }
+      ]
+    }
+  ]
+}

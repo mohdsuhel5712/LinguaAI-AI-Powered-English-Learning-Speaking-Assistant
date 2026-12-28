@@ -1,0 +1,100 @@
+
+{
+  "title": "Fluency AI Learning",
+  "description": "Learn English step by step, from basic fundamentals to confident communication.",
+  "categories": [
+    {
+      "id": "fundamentals",
+      "title": "English Fundamentals",
+      "description": "Build a strong foundation in English.",
+      "icon": "book",
+      "level": "Beginner",
+      "lessons": [
+        {"id": "alphabet_pronunciation", "title": "English Alphabet and Pronunciation", "duration": "15 min"},
+        {"id": "basic_vocabulary", "title": "Basic English Vocabulary", "duration": "20 min"},
+        {"id": "parts_of_speech", "title": "Parts of Speech", "duration": "20 min"},
+        {"id": "nouns_pronouns", "title": "Nouns and Pronouns", "duration": "20 min"},
+        {"id": "verbs_adjectives", "title": "Verbs and Adjectives", "duration": "20 min"},
+        {"id": "basic_sentence_structure", "title": "Basic Sentence Structure", "duration": "20 min"}
+      ]
+    },
+    {
+      "id": "sentence_formation",
+      "title": "Sentence Formation",
+      "description": "Learn to create correct English sentences.",
+      "icon": "message-square",
+      "level": "Beginner",
+      "lessons": [
+        {"id": "subject_verb_object", "title": "Subject, Verb and Object", "duration": "15 min"},
+        {"id": "positive_sentences", "title": "Positive Sentences", "duration": "15 min"},
+        {"id": "negative_sentences", "title": "Negative Sentences", "duration": "15 min"},
+        {"id": "yes_no_questions", "title": "Yes/No Questions", "duration": "15 min"},
+        {"id": "wh_questions", "title": "WH Questions", "duration": "20 min"},
+        {"id": "sentence_patterns", "title": "Common Sentence Patterns", "duration": "20 min"}
+      ]
+    },
+    {
+      "id": "daily_english",
+      "title": "Daily English",
+      "description": "Use English in everyday situations.",
+      "icon": "calendar",
+      "level": "Beginner",
+      "lessons": [
+        {"id": "greetings_introductions", "title": "Greetings and Introductions", "duration": "15 min"},
+        {"id": "daily_routines", "title": "Talking About Daily Routines", "duration": "15 min"},
+        {"id": "asking_directions", "title": "Asking for Directions", "duration": "20 min"},
+        {"id": "shopping_conversations", "title": "Shopping Conversations", "duration": "20 min"},
+        {"id": "food_restaurant", "title": "Food and Restaurant English", "duration": "20 min"},
+        {"id": "phone_conversations", "title": "Phone Conversations", "duration": "20 min"}
+      ]
+    },
+    {
+      "id": "grammar",
+      "title": "English Grammar",
+      "description": "Understand grammar rules and use them correctly.",
+      "icon": "graduation-cap",
+      "level": "Beginner to Intermediate",
+      "lessons": [
+        {"id": "present_simple", "title": "Simple Present Tense", "duration": "20 min"},
+        {"id": "present_continuous", "title": "Present Continuous Tense", "duration": "20 min"},
+        {"id": "past_simple", "title": "Simple Past Tense", "duration": "20 min"},
+        {"id": "future_simple", "title": "Simple Future Tense", "duration": "20 min"},
+        {"id": "articles", "title": "Articles: A, An and The", "duration": "15 min"},
+        {"id": "prepositions", "title": "Prepositions", "duration": "20 min"},
+        {"id": "conjunctions", "title": "Conjunctions", "duration": "15 min"},
+        {"id": "subject_verb_agreement", "title": "Subject-Verb Agreement", "duration": "20 min"},
+        {"id": "modals", "title": "Modal Verbs", "duration": "20 min"}
+      ]
+    },
+    {
+      "id": "communication",
+      "title": "English Communication",
+      "description": "Improve your ability to communicate clearly and politely.",
+      "icon": "users",
+      "level": "Intermediate",
+      "lessons": [
+        {"id": "starting_conversations", "title": "Starting Conversations", "duration": "20 min"},
+        {"id": "expressing_opinions", "title": "Expressing Opinions", "duration": "20 min"},
+        {"id": "asking_clarification", "title": "Asking Questions and Clarification", "duration": "20 min"},
+        {"id": "polite_requests", "title": "Polite Requests and Responses", "duration": "20 min"},
+        {"id": "group_discussions", "title": "Group Discussions", "duration": "25 min"},
+        {"id": "workplace_communication", "title": "Workplace Communication", "duration": "25 min"}
+      ]
+    },
+    {
+      "id": "fluency",
+      "title": "English Fluency",
+      "description": "Develop confidence, natural speaking and fluency.",
+      "icon": "mic",
+      "level": "Intermediate to Advanced",
+      "lessons": [
+        {"id": "think_in_english", "title": "How to Think in English", "duration": "20 min"},
+        {"id": "speak_with_confidence", "title": "Speaking with Confidence", "duration": "20 min"},
+        {"id": "pronunciation_stress", "title": "Pronunciation and Word Stress", "duration": "20 min"},
+        {"id": "connected_speech", "title": "Connected Speech", "duration": "20 min"},
+        {"id": "storytelling", "title": "Storytelling in English", "duration": "25 min"},
+        {"id": "common_speaking_mistakes", "title": "Common Speaking Mistakes", "duration": "20 min"}
+      ]
+    }
+  ]
+}

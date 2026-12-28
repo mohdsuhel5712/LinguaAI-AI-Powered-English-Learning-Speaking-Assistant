@@ -1,0 +1,380 @@
+{% extends "base.html" %}
+
+{% block title %}{{ lesson.title }} | Fluency AI{% endblock %}
+
+{% block extra_css %}
+<style>
+      .lesson-layout {
+            max-width: 1250px;
+            margin: auto;
+      }
+
+      .lesson-header {
+            margin-bottom: 25px;
+      }
+
+      .lesson-header h1 {
+            color: #172554;
+            font-size: 30px;
+            font-weight: 800;
+      }
+
+      .lesson-description {
+            color: #64748b;
+      }
+
+      .lesson-section {
+            background: white;
+            border: 1px solid #e5e7eb;
+            border-radius: 13px;
+            padding: 25px;
+            margin-bottom: 22px;
+      }
+
+      .lesson-section h3 {
+            font-size: 20px;
+            font-weight: 750;
+            color: #172554;
+            margin-bottom: 14px;
+      }
+
+      .lesson-section p {
+            color: #475569;
+            line-height: 1.8;
+      }
+
+      .objective-list li {
+            margin-bottom: 10px;
+            color: #475569;
+      }
+
+      .example-box {
+            background: #f1f5f9;
+            border-left: 4px solid #4f46e5;
+            border-radius: 7px;
+            padding: 14px 18px;
+            margin-top: 12px;
+      }
+
+      .example-box p {
+            margin: 0 0 8px;
+            color: #334155;
+      }
+
+      .example-box p:last-child {
+            margin-bottom: 0;
+      }
+
+      .practice-option {
+            display: block;
+            background: #f8fafc;
+            border: 1px solid #e2e8f0;
+            border-radius: 8px;
+            padding: 12px 15px;
+            margin: 10px 0;
+      }
+
+      .practice-answer {
+            margin-top: 14px;
+            color: #166534;
+            background: #f0fdf4;
+            padding: 14px;
+            border-radius: 8px;
+      }
+
+      .lesson-navigation {
+            display: flex;
+            justify-content: space-between;
+            gap: 12px;
+            margin: 25px 0;
+      }
+
+      .lesson-sidebar-category {
+            font-size: 11px;
+            font-weight: 800;
+            color: #94a3b8;
+            letter-spacing: 1px;
+            text-transform: uppercase;
+            margin: 0 0 12px;
+      }
+
+      .lesson-sidebar-link {
+            display: block;
+            padding: 10px 12px;
+            margin-bottom: 5px;
+            border-radius: 8px;
+            color: #475569;
+            font-size: 13px;
+            font-weight: 600;
+            text-decoration: none;
+      }
+
+      .lesson-sidebar-link:hover,
+      .lesson-sidebar-link.active {
+            background: #eef2ff;
+            color: #4f46e5;
+      }
+
+      @media(max-width: 576px) {
+            .lesson-header h1 {
+                  font-size: 24px;
+            }
+
+            .lesson-section {
+                  padding: 18px;
+            }
+      }
+</style>
+{% endblock %}
+
+
+{% block sidebar_links %}
+
+<p class="lesson-sidebar-category mt-4">
+      {{ category.replace('_', ' ') }} Lessons
+</p>
+
+{% for item in lessons %}
+
+<a href="{{ url_for(
+        'learning.lesson',
+        category=category,
+        lesson_id=item.id
+    ) }}" class="lesson-sidebar-link
+    {% if item.id|string == lesson.id|string %}active{% endif %}">
+
+      {{ loop.index }}. {{ item.title }}
+
+</a>
+
+{% endfor %}
+
+{% endblock %}
+
+
+{% block content %}
+
+<div class="lesson-layout">
+
+      <!-- LESSON HEADER -->
+
+      <div class="lesson-header">
+
+            <a href="{{ url_for('learning.dashboard') }}" class="text-decoration-none small">
+
+                  <i class="bi bi-arrow-left"></i>
+                  Learning Dashboard
+
+            </a>
+
+            <div class="mt-4">
+
+                  <span class="badge bg-primary mb-3">
+                        {{ category.replace('_', ' ')|title }}
+                  </span>
+
+                  <h1>{{ lesson.title }}</h1>
+
+                  <p class="lesson-description mt-2">
+                        Improve your English with this structured lesson.
+                  </p>
+
+                  <span class="badge bg-light text-dark border">
+                        {{ lesson.level }}
+                  </span>
+
+            </div>
+
+      </div>
+
+
+      <!-- LEARNING OBJECTIVES -->
+
+      <section class="lesson-section">
+
+            <h3>
+                  <i class="bi bi-bullseye text-primary me-2"></i>
+                  Learning Objectives
+            </h3>
+
+            <p>After completing this lesson, you will be able to:</p>
+
+            <ul class="objective-list">
+
+                  {% for objective in lesson.objectives %}
+
+                  <li>{{ objective }}</li>
+
+                  {% endfor %}
+
+            </ul>
+
+      </section>
+
+
+      <!-- LESSON CONTENT -->
+
+      {% for section in lesson.sections %}
+
+      <section class="lesson-section">
+
+            <h3>{{ section.heading }}</h3>
+
+            <p>{{ section.content }}</p>
+
+            {% if section.examples %}
+
+            <div class="example-box">
+
+                  <strong class="d-block mb-2">
+                        <i class="bi bi-lightbulb text-warning me-2"></i>
+                        Examples
+                  </strong>
+
+                  {% for example in section.examples %}
+
+                  <p>{{ example }}</p>
+
+                  {% endfor %}
+
+            </div>
+
+            {% endif %}
+
+      </section>
+
+      {% endfor %}
+
+
+      <!-- PRACTICE QUESTIONS -->
+
+      <section class="lesson-section">
+
+            <h3>
+                  <i class="bi bi-pencil-square text-primary me-2"></i>
+                  Practice Exercises
+            </h3>
+
+            <p>Test your understanding of this lesson.</p>
+
+            {% for question in lesson.practice %}
+
+            <div class="mb-4">
+
+                  <strong>
+                        {{ loop.index }}. {{ question.question }}
+                  </strong>
+
+                  {% if question.type == "mcq" %}
+
+                  {% for option in question.options %}
+
+                  <div class="practice-option">
+                        {{ option }}
+                  </div>
+
+                  {% endfor %}
+
+                  {% endif %}
+
+                  <details class="mt-3">
+
+                        <summary class="text-primary fw-semibold" style="cursor:pointer">
+
+                              Show Answer and Explanation
+
+                        </summary>
+
+                        <div class="practice-answer">
+
+                              <strong>Correct Answer:</strong>
+
+                              <p class="mb-2">
+                                    {{ question.answer }}
+                              </p>
+
+                              <strong>Explanation:</strong>
+
+                              <p class="mb-0">
+                                    {{ question.explanation }}
+                              </p>
+
+                        </div>
+
+                  </details>
+
+            </div>
+
+            {% endfor %}
+
+      </section>
+
+
+      <!-- PREVIOUS / NEXT NAVIGATION -->
+
+      {% set current_index = namespace(value=0) %}
+
+      {% for item in lessons %}
+
+      {% if item.id|string == lesson.id|string %}
+
+      {% set current_index.value = loop.index0 %}
+
+      {% endif %}
+
+      {% endfor %}
+
+      <div class="lesson-navigation">
+
+            {% if current_index.value > 0 %}
+
+            <a href="{{ url_for(
+                'learning.lesson',
+                category=category,
+                lesson_id=lessons[current_index.value - 1].id
+            ) }}" class="btn btn-outline-primary">
+
+                  <i class="bi bi-arrow-left"></i>
+                  Previous
+
+            </a>
+
+            {% else %}
+
+            <a href="{{ url_for('learning.dashboard') }}" class="btn btn-outline-secondary">
+
+                  <i class="bi bi-grid"></i>
+                  Dashboard
+
+            </a>
+
+            {% endif %}
+
+
+            {% if current_index.value < lessons|length - 1 %} <a href="{{ url_for(
+                'learning.lesson',
+                category=category,
+                lesson_id=lessons[current_index.value + 1].id
+            ) }}" class="btn btn-primary">
+
+                  Next Lesson
+                  <i class="bi bi-arrow-right"></i>
+
+                  </a>
+
+                  {% else %}
+
+                  <a href="{{ url_for('learning.dashboard') }}" class="btn btn-success">
+
+                        Complete Category
+                        <i class="bi bi-check-circle"></i>
+
+                  </a>
+
+                  {% endif %}
+
+      </div>
+
+</div>
+
+{% endblock %}

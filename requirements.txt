@@ -1,0 +1,104 @@
+Flask
+torch
+transformers
+datasets
+accelerate
+sentencepiece
+
+
+english_ai_agent/
+│
+├── app.py
+├── config.py
+├── requirements.txt
+│
+├── data/
+│   └── conversations.json
+│
+├── model/
+│   ├── __init__.py
+│   ├── tokenizer.py
+│   ├── train.py
+│   └── chatbot.py
+│
+├── speech/
+│   ├── __init__.py
+│   ├── speech_to_text.py
+│   └── text_to_speech.py
+│
+├── templates/
+│   └── index.html
+│
+├── static/
+│   ├── css/
+│   │   └── style.css
+│   └── js/
+│       └── app.js
+│
+└── models/
+    └── saved_model/
+
+
+
+/////////////
+Flask
+ │
+ ├── Web Interface
+ │
+ ├── AI Model
+ │
+ ├── Speech-to-Text
+ │
+ └── Text-to-Speech
+
+
+
+
+✅ Step 1 — Flask Chat UI
+        ↓
+🔜 Step 2 — Small Hugging Face model
+        ↓
+🔜 Step 3 — Small English conversation dataset
+        ↓
+🔜 Step 4 — Tokenization
+        ↓
+🔜 Step 5 — Fine-tuning
+        ↓
+🔜 Step 6 — Save our trained model
+        ↓
+🔜 Step 7 — Connect fine-tuned model to Flask
+        ↓
+🔜 Step 8 — Conversation memory
+        ↓
+🔜 Step 9 — Speech-to-Text
+        ↓
+🔜 Step 10 — Text-to-Speech
+        ↓
+🎤🔊 Final English AI Agent
+
+
+
+Phase 2 — Make the Voice Assistant robust
+
+We should improve these things:
+
+🎤 Start/Stop Voice Mode
+🔊 Prevent microphone from hearing the AI's own voice
+⏳ Show Listening → Thinking → Speaking states clearly
+🛑 Add a Stop Speaking button
+🎙️ Allow continuous conversation:
+
+
+7. Development roadmap
+I recommend developing this in the following order.
+Phase	Development task
+Phase 1	Analyze existing source code and preserve working modules
+Phase 2	Develop the central AI Agent Brain
+Phase 3	Implement conversation memory and context management
+Phase 4	Build grammar and vocabulary mistake detection
+Phase 5	Implement adaptive question generation
+Phase 6	Implement four proficiency levels
+Phase 7	Integrate voice conversation and natural TTS
+Phase 8	Connect all four learning modules
+Phase 9	Implement learner progress tracking and evaluation
+Phase 10	Testing, optimization and deployment

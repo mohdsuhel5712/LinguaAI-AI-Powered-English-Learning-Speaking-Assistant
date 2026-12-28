@@ -1,0 +1,266 @@
+
+{
+  "category": "Fluency",
+  "description": "Improve English speaking fluency, pronunciation, confidence and natural communication.",
+  "lessons": [
+    {
+      "id": "think_in_english",
+      "title": "How to Think in English",
+      "level": "Beginner",
+      "objectives": [
+        "Understand why thinking in English improves fluency.",
+        "Practice simple thoughts in English.",
+        "Reduce translation from your native language."
+      ],
+      "sections": [
+        {
+          "heading": "What Does Thinking in English Mean?",
+          "content": "Thinking in English means creating thoughts directly in English instead of translating every sentence from another language.",
+          "examples": [
+            "I am hungry.",
+            "I need some water.",
+            "Today is a beautiful day."
+          ]
+        },
+        {
+          "heading": "Daily Thinking Practice",
+          "content": "Describe your surroundings and daily activities using simple English sentences.",
+          "examples": [
+            "I am sitting in my room.",
+            "My phone is on the table.",
+            "I am going to college."
+          ]
+        }
+      ],
+      "practice": [
+        {
+          "question": "Which sentence is a good example of thinking directly in English?",
+          "type": "mcq",
+          "options": [
+            "I am feeling happy today.",
+            "Translate every word first.",
+            "Avoid making English sentences."
+          ],
+          "answer": "I am feeling happy today.",
+          "explanation": "Creating simple thoughts directly in English helps develop fluency."
+        }
+      ]
+    },
+    {
+      "id": "speak_with_confidence",
+      "title": "Speaking with Confidence",
+      "level": "Beginner",
+      "objectives": [
+        "Understand common causes of speaking hesitation.",
+        "Practice speaking without fear of mistakes.",
+        "Develop confidence through regular practice."
+      ],
+      "sections": [
+        {
+          "heading": "Build Speaking Confidence",
+          "content": "Confidence develops through regular practice. Focus on communicating your message instead of trying to speak perfectly.",
+          "examples": [
+            "I would like to share my opinion.",
+            "Let me explain my idea.",
+            "I am learning English every day."
+          ]
+        },
+        {
+          "heading": "Practice Speaking Aloud",
+          "content": "Choose a familiar topic and speak about it for one minute. Record yourself and identify areas for improvement.",
+          "examples": [
+            "My daily routine",
+            "My favourite subject",
+            "My future career goals"
+          ]
+        }
+      ],
+      "practice": [
+        {
+          "question": "What is the best way to improve speaking confidence?",
+          "type": "mcq",
+          "options": [
+            "Avoid speaking English.",
+            "Practice speaking regularly.",
+            "Wait until your grammar is perfect."
+          ],
+          "answer": "Practice speaking regularly.",
+          "explanation": "Regular practice helps reduce hesitation and builds confidence."
+        }
+      ]
+    },
+    {
+      "id": "pronunciation_stress",
+      "title": "Pronunciation and Word Stress",
+      "level": "Intermediate",
+      "objectives": [
+        "Understand basic English pronunciation.",
+        "Recognize stressed syllables.",
+        "Practice speaking words clearly."
+      ],
+      "sections": [
+        {
+          "heading": "What Is Pronunciation?",
+          "content": "Pronunciation is the way a word is spoken. Clear pronunciation helps listeners understand your message.",
+          "examples": [
+            "Teacher",
+            "Computer",
+            "Beautiful"
+          ]
+        },
+        {
+          "heading": "Understanding Word Stress",
+          "content": "Word stress means giving extra emphasis to one syllable in a word. Correct stress makes speech sound more natural.",
+          "examples": [
+            "TA-ble",
+            "DOC-tor",
+            "be-GIN-ner"
+          ]
+        }
+      ],
+      "practice": [
+        {
+          "question": "What does word stress mean?",
+          "type": "mcq",
+          "options": [
+            "Speaking without pauses.",
+            "Giving emphasis to a syllable.",
+            "Speaking very quickly."
+          ],
+          "answer": "Giving emphasis to a syllable.",
+          "explanation": "Word stress highlights a particular syllable in a spoken word."
+        }
+      ]
+    },
+    {
+      "id": "connected_speech",
+      "title": "Connected Speech",
+      "level": "Intermediate",
+      "objectives": [
+        "Understand how words connect in natural speech.",
+        "Recognize common connected speech patterns.",
+        "Practice speaking smoothly."
+      ],
+      "sections": [
+        {
+          "heading": "What Is Connected Speech?",
+          "content": "Connected speech happens when words flow together during natural conversation. Their sounds may change or become linked.",
+          "examples": [
+            "Want to → Wanna (informal pronunciation)",
+            "Going to → Gonna (informal pronunciation)",
+            "An apple → Sounds connected between the words"
+          ]
+        },
+        {
+          "heading": "Practice Natural Speech",
+          "content": "Listen to natural English conversations and notice how speakers connect words. Use informal forms only in suitable situations.",
+          "examples": [
+            "What are you doing?",
+            "I am going to school.",
+            "Can I have a cup of tea?"
+          ]
+        }
+      ],
+      "practice": [
+        {
+          "question": "What is connected speech?",
+          "type": "mcq",
+          "options": [
+            "Speaking each word separately.",
+            "Words flowing together in natural speech.",
+            "Writing words without spaces."
+          ],
+          "answer": "Words flowing together in natural speech.",
+          "explanation": "Connected speech describes how sounds link and change in fluent conversation."
+        }
+      ]
+    },
+    {
+      "id": "storytelling",
+      "title": "Storytelling in English",
+      "level": "Intermediate",
+      "objectives": [
+        "Learn to organize a short story.",
+        "Use sequencing words.",
+        "Improve descriptive speaking."
+      ],
+      "sections": [
+        {
+          "heading": "Structure of a Story",
+          "content": "A simple story generally includes an introduction, events and a conclusion. Organizing ideas makes storytelling easier.",
+          "examples": [
+            "Yesterday, I visited my friend.",
+            "First, we went to the market.",
+            "Finally, we returned home."
+          ]
+        },
+        {
+          "heading": "Useful Sequencing Words",
+          "content": "Sequencing words help listeners follow the order of events.",
+          "examples": [
+            "First",
+            "Then",
+            "After that",
+            "Finally"
+          ]
+        }
+      ],
+      "practice": [
+        {
+          "question": "Which word is commonly used to introduce the final event in a story?",
+          "type": "mcq",
+          "options": [
+            "First",
+            "Finally",
+            "Meanwhile"
+          ],
+          "answer": "Finally",
+          "explanation": "Finally is commonly used to introduce the last event or conclusion."
+        }
+      ]
+    },
+    {
+      "id": "common_speaking_mistakes",
+      "title": "Common Speaking Mistakes",
+      "level": "Intermediate",
+      "objectives": [
+        "Identify common spoken English mistakes.",
+        "Learn their correct forms.",
+        "Improve accuracy while speaking."
+      ],
+      "sections": [
+        {
+          "heading": "Common Grammar Mistakes",
+          "content": "Some mistakes occur frequently when learners speak English. Understanding the correct forms helps improve communication.",
+          "examples": [
+            "Incorrect: He go to school. Correct: He goes to school.",
+            "Incorrect: She don't know. Correct: She doesn't know.",
+            "Incorrect: I am agree. Correct: I agree."
+          ]
+        },
+        {
+          "heading": "Improve Through Self-Correction",
+          "content": "Listen to your own speech, identify repeated mistakes and practice the correct sentence patterns.",
+          "examples": [
+            "I went to college yesterday.",
+            "She does not like coffee.",
+            "I agree with your opinion."
+          ]
+        }
+      ],
+      "practice": [
+        {
+          "question": "Choose the grammatically correct sentence.",
+          "type": "mcq",
+          "options": [
+            "He go to school.",
+            "He goes to school.",
+            "He going to school."
+          ],
+          "answer": "He goes to school.",
+          "explanation": "With he, she or it, the present simple verb generally takes -s or -es."
+        }
+      ]
+    }
+  ]
+}

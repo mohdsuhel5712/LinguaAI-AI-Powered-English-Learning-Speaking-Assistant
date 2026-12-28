@@ -1,0 +1,404 @@
+
+{
+  "category": "Grammar",
+  "description": "Learn essential English grammar rules, tenses and sentence structures.",
+  "lessons": [
+    {
+      "id": "present_simple",
+      "title": "Present Simple Tense",
+      "level": "Beginner",
+      "objectives": [
+        "Understand the present simple tense.",
+        "Learn positive, negative and question forms.",
+        "Describe habits and daily routines."
+      ],
+      "sections": [
+        {
+          "heading": "What Is Present Simple Tense?",
+          "content": "The present simple tense describes habits, routines, facts and general truths. With he, she and it, the verb usually takes s or es.",
+          "examples": [
+            "I play cricket.",
+            "She goes to college.",
+            "The sun rises in the east."
+          ]
+        },
+        {
+          "heading": "Negative and Question Forms",
+          "content": "Use do not or does not for negative sentences. Use do or does to form questions.",
+          "examples": [
+            "I do not play football.",
+            "He does not like coffee.",
+            "Do you speak English?",
+            "Does she work here?"
+          ]
+        }
+      ],
+      "practice": [
+        {
+          "question": "Choose the correct sentence.",
+          "type": "mcq",
+          "options": [
+            "She go to school.",
+            "She goes to school.",
+            "She going to school."
+          ],
+          "answer": "She goes to school.",
+          "explanation": "With he, she or it, the present simple verb generally takes s or es."
+        }
+      ]
+    },
+    {
+      "id": "present_continuous",
+      "title": "Present Continuous Tense",
+      "level": "Beginner",
+      "objectives": [
+        "Understand ongoing actions.",
+        "Learn the am, is and are helping verbs.",
+        "Form positive, negative and question sentences."
+      ],
+      "sections": [
+        {
+          "heading": "What Is Present Continuous?",
+          "content": "The present continuous tense describes an action happening now or around the present time. Its structure is subject + am/is/are + verb-ing.",
+          "examples": [
+            "I am studying English.",
+            "She is cooking food.",
+            "They are playing cricket."
+          ]
+        },
+        {
+          "heading": "Negative and Question Forms",
+          "content": "Add not after am, is or are to make negative sentences. Move the helping verb before the subject to form questions.",
+          "examples": [
+            "I am not sleeping.",
+            "He is not working.",
+            "Are you listening?",
+            "Is she reading?"
+          ]
+        }
+      ],
+      "practice": [
+        {
+          "question": "Choose the correct sentence.",
+          "type": "mcq",
+          "options": [
+            "She is read a book.",
+            "She reading a book.",
+            "She is reading a book."
+          ],
+          "answer": "She is reading a book.",
+          "explanation": "Present continuous uses am, is or are followed by the verb ending in ing."
+        }
+      ]
+    },
+    {
+      "id": "past_simple",
+      "title": "Past Simple Tense",
+      "level": "Beginner",
+      "objectives": [
+        "Understand completed past actions.",
+        "Learn regular and irregular past verbs.",
+        "Make negative and question sentences."
+      ],
+      "sections": [
+        {
+          "heading": "What Is Past Simple?",
+          "content": "The past simple tense describes actions that started and finished in the past. Regular verbs commonly take ed, while irregular verbs have different forms.",
+          "examples": [
+            "I visited my friend yesterday.",
+            "She played badminton.",
+            "He went to the market."
+          ]
+        },
+        {
+          "heading": "Negative and Question Forms",
+          "content": "Use did not followed by the base form of the verb for negative sentences. Use did before the subject in questions.",
+          "examples": [
+            "I did not go there.",
+            "She did not call me.",
+            "Did you finish your homework?",
+            "Did he attend the meeting?"
+          ]
+        }
+      ],
+      "practice": [
+        {
+          "question": "Choose the correct past simple sentence.",
+          "type": "mcq",
+          "options": [
+            "I go to school yesterday.",
+            "I went to school yesterday.",
+            "I going to school yesterday."
+          ],
+          "answer": "I went to school yesterday.",
+          "explanation": "Went is the past form of the irregular verb go."
+        }
+      ]
+    },
+    {
+      "id": "future_simple",
+      "title": "Future Simple Tense",
+      "level": "Beginner",
+      "objectives": [
+        "Understand future actions and predictions.",
+        "Use will in sentences.",
+        "Form negative and question sentences."
+      ],
+      "sections": [
+        {
+          "heading": "What Is Future Simple?",
+          "content": "The future simple tense describes actions or events that will happen in the future. Its basic structure is subject + will + base verb.",
+          "examples": [
+            "I will study tomorrow.",
+            "She will call you.",
+            "They will visit Delhi."
+          ]
+        },
+        {
+          "heading": "Negative and Question Forms",
+          "content": "Use will not or won't for negative sentences. Place will before the subject to form questions.",
+          "examples": [
+            "I will not be late.",
+            "He won't attend the meeting.",
+            "Will you help me?",
+            "Will they come tomorrow?"
+          ]
+        }
+      ],
+      "practice": [
+        {
+          "question": "Complete the sentence: I _____ call you tomorrow.",
+          "type": "mcq",
+          "options": [
+            "will",
+            "did",
+            "am"
+          ],
+          "answer": "will",
+          "explanation": "Will is used to express future actions in the future simple tense."
+        }
+      ]
+    },
+    {
+      "id": "articles",
+      "title": "Articles: A, An and The",
+      "level": "Beginner",
+      "objectives": [
+        "Understand English articles.",
+        "Differentiate between a and an.",
+        "Learn when to use the."
+      ],
+      "sections": [
+        {
+          "heading": "Indefinite Articles: A and An",
+          "content": "A and an are used with singular countable nouns when referring to something nonspecific. Use a before a consonant sound and an before a vowel sound.",
+          "examples": [
+            "A book",
+            "A university",
+            "An apple",
+            "An honest person"
+          ]
+        },
+        {
+          "heading": "Definite Article: The",
+          "content": "The is used when referring to a specific person, place or thing that is known to the speaker and listener.",
+          "examples": [
+            "The sun is bright.",
+            "Please close the door.",
+            "The book on the table is mine."
+          ]
+        }
+      ],
+      "practice": [
+        {
+          "question": "Choose the correct article: She ate _____ apple.",
+          "type": "mcq",
+          "options": [
+            "a",
+            "an",
+            "the"
+          ],
+          "answer": "an",
+          "explanation": "Apple begins with a vowel sound, so an is used."
+        }
+      ]
+    },
+    {
+      "id": "prepositions",
+      "title": "Prepositions",
+      "level": "Beginner",
+      "objectives": [
+        "Understand the purpose of prepositions.",
+        "Use prepositions of place and time.",
+        "Build correct sentences."
+      ],
+      "sections": [
+        {
+          "heading": "What Are Prepositions?",
+          "content": "Prepositions show relationships between nouns or pronouns and other words. They commonly indicate place, time or direction.",
+          "examples": [
+            "The book is on the table.",
+            "She is in the room.",
+            "The meeting starts at 10 AM."
+          ]
+        },
+        {
+          "heading": "Common Prepositions",
+          "content": "In, on and at are frequently used for time and place. Their usage depends on the context.",
+          "examples": [
+            "In India",
+            "On Monday",
+            "At 5 PM",
+            "Under the chair",
+            "Between two buildings"
+          ]
+        }
+      ],
+      "practice": [
+        {
+          "question": "Complete the sentence: The book is _____ the table.",
+          "type": "mcq",
+          "options": [
+            "on",
+            "at",
+            "between"
+          ],
+          "answer": "on",
+          "explanation": "On indicates that something is positioned on a surface."
+        }
+      ]
+    },
+    {
+      "id": "conjunctions",
+      "title": "Conjunctions",
+      "level": "Intermediate",
+      "objectives": [
+        "Understand conjunctions.",
+        "Use and, but, or and because.",
+        "Connect ideas in sentences."
+      ],
+      "sections": [
+        {
+          "heading": "What Are Conjunctions?",
+          "content": "Conjunctions are words used to connect words, phrases or clauses. They help make sentences more meaningful.",
+          "examples": [
+            "I like tea and coffee.",
+            "He is poor but honest.",
+            "Study hard or you may fail."
+          ]
+        },
+        {
+          "heading": "Common Conjunctions",
+          "content": "And adds information, but shows contrast, or presents alternatives, and because gives a reason.",
+          "examples": [
+            "I was tired, but I continued working.",
+            "You can have tea or coffee.",
+            "I stayed home because it was raining."
+          ]
+        }
+      ],
+      "practice": [
+        {
+          "question": "Choose the correct conjunction: I stayed home _____ it was raining.",
+          "type": "mcq",
+          "options": [
+            "because",
+            "but",
+            "or"
+          ],
+          "answer": "because",
+          "explanation": "Because introduces the reason for an action."
+        }
+      ]
+    },
+    {
+      "id": "subject_verb_agreement",
+      "title": "Subject-Verb Agreement",
+      "level": "Intermediate",
+      "objectives": [
+        "Understand agreement between subjects and verbs.",
+        "Identify singular and plural subjects.",
+        "Avoid common grammar mistakes."
+      ],
+      "sections": [
+        {
+          "heading": "What Is Subject-Verb Agreement?",
+          "content": "Subject-verb agreement means that the verb must match its subject in number and person. Singular subjects generally take singular verb forms, while plural subjects take plural forms.",
+          "examples": [
+            "He plays cricket.",
+            "They play cricket.",
+            "The student studies English.",
+            "The students study English."
+          ]
+        },
+        {
+          "heading": "Common Rules",
+          "content": "In the present simple tense, he, she and it generally take verbs ending in s or es. I, you, we and they use the base form.",
+          "examples": [
+            "She works in an office.",
+            "We work together.",
+            "My brother likes music.",
+            "My friends like music."
+          ]
+        }
+      ],
+      "practice": [
+        {
+          "question": "Choose the correct sentence.",
+          "type": "mcq",
+          "options": [
+            "They plays football.",
+            "They play football.",
+            "They playing football."
+          ],
+          "answer": "They play football.",
+          "explanation": "They is a plural subject and takes the base verb play."
+        }
+      ]
+    },
+    {
+      "id": "modals",
+      "title": "Modal Verbs",
+      "level": "Intermediate",
+      "objectives": [
+        "Understand modal verbs.",
+        "Use can, could, should and must.",
+        "Express ability, advice and obligation."
+      ],
+      "sections": [
+        {
+          "heading": "What Are Modal Verbs?",
+          "content": "Modal verbs are helping verbs that express ability, possibility, permission, advice or necessity. They are followed by the base form of the main verb.",
+          "examples": [
+            "I can swim.",
+            "You should study regularly.",
+            "We must follow the rules."
+          ]
+        },
+        {
+          "heading": "Common Modal Verbs",
+          "content": "Can expresses ability or permission, could expresses past ability or polite requests, should gives advice, and must expresses strong necessity.",
+          "examples": [
+            "Can you help me?",
+            "Could you open the window?",
+            "You should exercise daily.",
+            "Students must follow the instructions."
+          ]
+        }
+      ],
+      "practice": [
+        {
+          "question": "Which modal verb is commonly used to give advice?",
+          "type": "mcq",
+          "options": [
+            "Should",
+            "Must",
+            "Can"
+          ],
+          "answer": "Should",
+          "explanation": "Should is commonly used to give advice or recommendations."
+        }
+      ]
+    }
+  ]
+}

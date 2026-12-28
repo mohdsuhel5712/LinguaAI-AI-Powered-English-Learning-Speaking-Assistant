@@ -1,0 +1,195 @@
+{% extends "base.html" %}
+
+{% block title %}Create Account | FluencyAI{% endblock %}
+
+{% block content %}
+
+<style>
+      .auth-page {
+            min-height: 85vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            padding: 45px 15px;
+            background: #f5f7ff;
+      }
+
+      .auth-container {
+            width: 100%;
+            max-width: 1050px;
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            background: white;
+            border-radius: 22px;
+            overflow: hidden;
+            box-shadow: 0 12px 40px rgba(30, 40, 90, .09);
+      }
+
+      .auth-left {
+            padding: 50px 45px;
+      }
+
+      .auth-right {
+            background: linear-gradient(145deg, #4f46e5, #7c3aed);
+            color: white;
+            padding: 55px 40px;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            text-align: center;
+      }
+
+      .auth-icon {
+            font-size: 48px;
+            margin-bottom: 15px;
+      }
+
+      .auth-left h2 {
+            font-weight: 800;
+            color: #20244a;
+      }
+
+      .auth-subtitle {
+            color: #777;
+            margin-bottom: 28px;
+      }
+
+      .auth-form label {
+            font-weight: 600;
+            margin-bottom: 7px;
+            color: #353957;
+      }
+
+      .auth-form .form-control {
+            padding: 12px 14px;
+            border-radius: 10px;
+            margin-bottom: 17px;
+      }
+
+      .auth-btn {
+            width: 100%;
+            padding: 13px;
+            border: 0;
+            border-radius: 10px;
+            color: white;
+            background: #5548dc;
+            font-weight: 700;
+      }
+
+      .auth-btn:hover {
+            background: #4035b5;
+      }
+
+      .auth-link {
+            color: #5548dc;
+            font-weight: 700;
+            text-decoration: none;
+      }
+
+      .auth-right h2 {
+            font-weight: 800;
+            margin-bottom: 20px;
+      }
+
+      .auth-right p {
+            line-height: 1.8;
+            color: #eeeeff;
+      }
+
+      .learning-points {
+            text-align: left;
+            margin-top: 25px;
+            line-height: 2.5;
+      }
+
+      @media(max-width: 768px) {
+            .auth-container {
+                  grid-template-columns: 1fr;
+            }
+
+            .auth-right {
+                  padding: 35px 25px;
+            }
+
+            .auth-left {
+                  padding: 35px 25px;
+            }
+      }
+</style>
+
+<div class="auth-page">
+      <div class="auth-container">
+
+            <div class="auth-left">
+
+                  <div class="auth-icon">📚</div>
+
+                  <h2>Create Your Account</h2>
+
+                  <p class="auth-subtitle">
+                        Start your English learning journey with FluencyAI.
+                  </p>
+
+                  {% if error %}
+                  <div class="alert alert-danger">
+                        {{ error }}
+                  </div>
+                  {% endif %}
+
+                  <form action="{{ url_for('register') }}" method="POST" class="auth-form">
+
+                        <label>Full Name</label>
+                        <input type="text" name="full_name" class="form-control" placeholder="Enter your full name"
+                              required>
+
+                        <label>Username</label>
+                        <input type="text" name="username" class="form-control" placeholder="Choose a username"
+                              required>
+
+                        <label>Email Address</label>
+                        <input type="email" name="email" class="form-control" placeholder="Enter your email" required>
+
+                        <label>Password</label>
+                        <input type="password" name="password" class="form-control"
+                              placeholder="Create a password (minimum 8 characters)" minlength="8" required>
+
+                        <button type="submit" class="auth-btn">
+                              Create Account →
+                        </button>
+
+                  </form>
+
+                  <p class="text-center mt-4">
+                        Already have an account?
+                        <a href="{{ url_for('user_login') }}" class="auth-link">
+                              Login
+                        </a>
+                  </p>
+
+            </div>
+
+            <div class="auth-right">
+
+                  <div style="font-size:65px;">🌍</div>
+
+                  <h2>Learn English. Speak Confidently.</h2>
+
+                  <p>
+                        Improve your grammar, vocabulary, reading
+                        and speaking skills with your AI-powered
+                        English learning companion.
+                  </p>
+
+                  <div class="learning-points">
+                        <div>✓ Personalized English Learning</div>
+                        <div>✓ Reading Comprehension Practice</div>
+                        <div>✓ Image-Driven Speaking Assessment</div>
+                        <div>✓ AI English Speaking Partner</div>
+                  </div>
+
+            </div>
+
+      </div>
+</div>
+
+{% endblock %}

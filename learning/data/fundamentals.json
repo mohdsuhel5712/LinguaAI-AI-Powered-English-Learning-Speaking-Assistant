@@ -1,0 +1,286 @@
+
+{
+  "category": "fundamentals",
+  "category_title": "English Fundamentals",
+  "description": "Build your English foundation through simple explanations and practical exercises.",
+  "lessons": [
+    {
+      "id": "alphabet_pronunciation",
+      "title": "English Alphabet and Pronunciation",
+      "level": "Beginner",
+      "objectives": [
+        "Recognize the 26 English letters.",
+        "Understand vowels and consonants.",
+        "Practice basic English pronunciation."
+      ],
+      "sections": [
+        {
+          "heading": "The English Alphabet",
+          "content": "The English alphabet contains 26 letters. Each letter has an uppercase and lowercase form.",
+          "examples": ["A - a", "B - b", "C - c", "D - d", "E - e"]
+        },
+        {
+          "heading": "Vowels",
+          "content": "There are five main vowels in English: A, E, I, O and U. The remaining 21 letters are consonants.",
+          "examples": ["A - Apple", "E - Elephant", "I - Ink", "O - Orange", "U - Umbrella"]
+        },
+        {
+          "heading": "Pronunciation",
+          "content": "Pronunciation means the way we speak or say a word. Listening and repeating words helps improve pronunciation.",
+          "examples": ["Book", "School", "Water", "Beautiful", "Friend"]
+        }
+      ],
+      "practice": [
+        {
+          "question": "How many letters are there in the English alphabet?",
+          "type": "multiple_choice",
+          "options": ["24", "25", "26", "28"],
+          "answer": "26",
+          "explanation": "The English alphabet has 26 letters."
+        },
+        {
+          "question": "Which of these is a vowel?",
+          "type": "multiple_choice",
+          "options": ["B", "C", "E", "G"],
+          "answer": "E",
+          "explanation": "A, E, I, O and U are the five main vowels."
+        }
+      ]
+    },
+    {
+      "id": "basic_vocabulary",
+      "title": "Basic English Vocabulary",
+      "level": "Beginner",
+      "objectives": [
+        "Learn commonly used English words.",
+        "Understand word meanings.",
+        "Use new words in sentences."
+      ],
+      "sections": [
+        {
+          "heading": "What is Vocabulary?",
+          "content": "Vocabulary means the collection of words a person knows and uses in a language.",
+          "examples": ["Happy - feeling good", "Beautiful - pleasing to see", "Quick - fast", "Begin - start"]
+        },
+        {
+          "heading": "Common Daily Words",
+          "content": "Learning frequently used words helps you understand conversations and express your thoughts.",
+          "examples": ["Food", "Water", "Family", "Work", "Study"]
+        },
+        {
+          "heading": "Using Words in Sentences",
+          "content": "Learn a word together with an example sentence so you understand how to use it.",
+          "examples": ["I am happy.", "This flower is beautiful.", "I study English every day."]
+        }
+      ],
+      "practice": [
+        {
+          "question": "What is the meaning of 'Quick'?",
+          "type": "multiple_choice",
+          "options": ["Slow", "Fast", "Weak", "Late"],
+          "answer": "Fast",
+          "explanation": "Quick means fast or happening in a short time."
+        },
+        {
+          "question": "Complete the sentence: I drink ____ every day.",
+          "type": "multiple_choice",
+          "options": ["Water", "Chair", "Book", "Road"],
+          "answer": "Water",
+          "explanation": "Water is something we drink."
+        }
+      ]
+    },
+    {
+      "id": "parts_of_speech",
+      "title": "Parts of Speech",
+      "level": "Beginner",
+      "objectives": [
+        "Understand the main parts of speech.",
+        "Identify words by their grammatical roles.",
+        "Recognize parts of speech in sentences."
+      ],
+      "sections": [
+        {
+          "heading": "What are Parts of Speech?",
+          "content": "Parts of speech are groups that classify words according to their roles in a sentence.",
+          "examples": ["Noun", "Pronoun", "Verb", "Adjective", "Adverb", "Preposition", "Conjunction", "Interjection"]
+        },
+        {
+          "heading": "Noun and Pronoun",
+          "content": "A noun names a person, place, animal or thing. A pronoun replaces a noun.",
+          "examples": ["Suhel is a student. - Suhel is a noun.", "He is a student. - He is a pronoun."]
+        },
+        {
+          "heading": "Verb, Adjective and Adverb",
+          "content": "A verb shows an action or state. An adjective describes a noun. An adverb describes a verb, adjective or another adverb.",
+          "examples": ["She runs. - runs is a verb.", "A beautiful flower. - beautiful is an adjective.", "He runs quickly. - quickly is an adverb."]
+        },
+        {
+          "heading": "Other Parts of Speech",
+          "content": "Prepositions show relationships, conjunctions connect words or sentences, and interjections express sudden feelings.",
+          "examples": ["The book is on the table. - on is a preposition.", "Tea and coffee. - and is a conjunction.", "Wow! - interjection."]
+        }
+      ],
+      "practice": [
+        {
+          "question": "Identify the noun: The boy plays cricket.",
+          "type": "multiple_choice",
+          "options": ["Plays", "The", "Boy", "Quickly"],
+          "answer": "Boy",
+          "explanation": "Boy is a noun because it names a person."
+        },
+        {
+          "question": "Which part of speech describes an action?",
+          "type": "multiple_choice",
+          "options": ["Noun", "Verb", "Adjective", "Pronoun"],
+          "answer": "Verb",
+          "explanation": "A verb expresses an action or state."
+        }
+      ]
+    },
+    {
+      "id": "nouns_pronouns",
+      "title": "Nouns and Pronouns",
+      "level": "Beginner",
+      "objectives": [
+        "Understand nouns and their types.",
+        "Recognize pronouns.",
+        "Use nouns and pronouns correctly."
+      ],
+      "sections": [
+        {
+          "heading": "What is a Noun?",
+          "content": "A noun is the name of a person, place, animal, thing or idea.",
+          "examples": ["Person: Teacher", "Place: Lucknow", "Animal: Dog", "Thing: Book", "Idea: Honesty"]
+        },
+        {
+          "heading": "Types of Nouns",
+          "content": "Common noun names a general person or thing. Proper noun names a specific one. Collective noun refers to a group. Abstract noun names an idea or quality.",
+          "examples": ["City - common noun", "India - proper noun", "Team - collective noun", "Kindness - abstract noun"]
+        },
+        {
+          "heading": "What is a Pronoun?",
+          "content": "A pronoun is a word used instead of a noun to avoid unnecessary repetition.",
+          "examples": ["I", "You", "He", "She", "It", "We", "They"]
+        },
+        {
+          "heading": "Using Pronouns",
+          "content": "Use pronouns according to the person or thing being discussed.",
+          "examples": ["Riya is a student. She is intelligent.", "Ali and I are friends. We study together."]
+        }
+      ],
+      "practice": [
+        {
+          "question": "Which of these is a proper noun?",
+          "type": "multiple_choice",
+          "options": ["City", "Country", "India", "School"],
+          "answer": "India",
+          "explanation": "India is the specific name of a country."
+        },
+        {
+          "question": "Choose the correct pronoun: Riya is my sister. ____ is kind.",
+          "type": "multiple_choice",
+          "options": ["He", "She", "They", "It"],
+          "answer": "She",
+          "explanation": "She is used for a female person."
+        }
+      ]
+    },
+    {
+      "id": "verbs_adjectives",
+      "title": "Verbs and Adjectives",
+      "level": "Beginner",
+      "objectives": [
+        "Identify verbs in sentences.",
+        "Understand adjectives.",
+        "Use descriptive words correctly."
+      ],
+      "sections": [
+        {
+          "heading": "What is a Verb?",
+          "content": "A verb expresses an action, occurrence or state.",
+          "examples": ["Run", "Eat", "Write", "Think", "Is"]
+        },
+        {
+          "heading": "Action and State Verbs",
+          "content": "Action verbs describe activities. State verbs describe conditions, feelings or situations.",
+          "examples": ["She writes a letter. - action verb", "I know the answer. - state verb"]
+        },
+        {
+          "heading": "What is an Adjective?",
+          "content": "An adjective describes a noun or pronoun. It can tell us about quality, size, color or quantity.",
+          "examples": ["A tall building.", "A red car.", "An intelligent student.", "Five books."]
+        },
+        {
+          "heading": "Using Verbs and Adjectives",
+          "content": "A sentence often uses a verb to express an action and an adjective to describe a person or thing.",
+          "examples": ["The clever boy studies.", "She is happy.", "The small dog runs."]
+        }
+      ],
+      "practice": [
+        {
+          "question": "Identify the verb: She writes a letter.",
+          "type": "multiple_choice",
+          "options": ["She", "Writes", "A", "Letter"],
+          "answer": "Writes",
+          "explanation": "Writes is the action performed by the subject."
+        },
+        {
+          "question": "Identify the adjective: It is a beautiful garden.",
+          "type": "multiple_choice",
+          "options": ["It", "Is", "Beautiful", "Garden"],
+          "answer": "Beautiful",
+          "explanation": "Beautiful describes the garden."
+        }
+      ]
+    },
+    {
+      "id": "basic_sentence_structure",
+      "title": "Basic Sentence Structure",
+      "level": "Beginner",
+      "objectives": [
+        "Understand the basic structure of an English sentence.",
+        "Identify subjects and predicates.",
+        "Create simple meaningful sentences."
+      ],
+      "sections": [
+        {
+          "heading": "What is a Sentence?",
+          "content": "A sentence is a group of words that expresses a complete thought. A sentence normally begins with a capital letter and ends with suitable punctuation.",
+          "examples": ["I am a student.", "She likes music.", "They play football."]
+        },
+        {
+          "heading": "Subject and Predicate",
+          "content": "The subject tells us who or what the sentence is about. The predicate tells us something about the subject.",
+          "examples": ["The boy | plays cricket.", "My mother | cooks food.", "Birds | fly in the sky."]
+        },
+        {
+          "heading": "Subject, Verb and Object",
+          "content": "A common English sentence pattern is Subject + Verb + Object (SVO). Not every sentence needs an object.",
+          "examples": ["I eat food. - I (Subject), eat (Verb), food (Object).", "She reads books.", "He sleeps. - no object is needed."]
+        },
+        {
+          "heading": "Writing Correct Sentences",
+          "content": "Use correct word order, capitalization and punctuation when writing sentences.",
+          "examples": ["Correct: I go to school.", "Incorrect: School to go I."]
+        }
+      ],
+      "practice": [
+        {
+          "question": "Choose the correct sentence.",
+          "type": "multiple_choice",
+          "options": ["I school go.", "Go I school.", "I go to school.", "School I to go."],
+          "answer": "I go to school.",
+          "explanation": "The correct word order is Subject + Verb + other information."
+        },
+        {
+          "question": "Identify the subject: The girl sings a song.",
+          "type": "multiple_choice",
+          "options": ["Sings", "A song", "The girl", "Song"],
+          "answer": "The girl",
+          "explanation": "The girl is the person performing the action."
+        }
+      ]
+    }
+  ]
+}

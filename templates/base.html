@@ -1,0 +1,388 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>{% block title %}Fluency AI {% endblock %}</title>
+
+    <link rel="icon"
+          type="image/png"
+          href="{{ url_for('static', filename='images/linguaai-logo.png') }}">
+
+    <link
+        href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
+        rel="stylesheet">
+
+    <link
+        href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css"
+        rel="stylesheet">
+
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"
+        rel="stylesheet">
+
+    <style>
+
+        :root {
+            --primary: #4f46e5;
+            --primary-dark: #3730a3;
+            --secondary: #6366f1;
+            --dark: #172554;
+            --text: #263248;
+            --muted: #64748b;
+            --background: #f5f7fb;
+            --white: #ffffff;
+            --border: #e5e7eb;
+        }
+
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            margin: 0;
+            background: var(--background);
+            color: var(--text);
+            font-family: 'Inter', sans-serif;
+        }
+
+        /* NAVBAR */
+
+        .main-navbar {
+            background: rgba(255,255,255,0.96);
+            border-bottom: 1px solid var(--border);
+            box-shadow: 0 3px 15px rgba(0,0,0,0.03);
+            padding: 14px 0;
+        }
+
+        .navbar-brand {
+            color: var(--dark);
+            font-size: 23px;
+            font-weight: 800;
+        }
+
+        .navbar-brand span {
+            color: var(--primary);
+        }
+
+        .brand-icon {
+            color: var(--primary);
+            margin-right: 5px;
+        }
+
+        .main-navbar .nav-link {
+            color: #475569;
+            font-weight: 600;
+            font-size: 14px;
+        }
+
+        .main-navbar .nav-link:hover,
+        .main-navbar .nav-link.active {
+            color: var(--primary);
+        }
+
+        /* PAGE LAYOUT */
+
+        .app-layout {
+            min-height: calc(100vh - 75px);
+            display: flex;
+        }
+
+        /* SIDEBAR */
+
+        .app-sidebar {
+            width: 245px;
+            min-width: 245px;
+            background: var(--white);
+            border-right: 1px solid var(--border);
+            padding: 28px 18px;
+        }
+
+        .sidebar-heading {
+            color: #94a3b8;
+            font-size: 11px;
+            font-weight: 800;
+            letter-spacing: 1.2px;
+            margin: 15px 12px;
+            text-transform: uppercase;
+        }
+
+        .sidebar-link {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            padding: 12px 14px;
+            margin-bottom: 6px;
+            color: #475569;
+            font-size: 14px;
+            font-weight: 600;
+            text-decoration: none;
+            border-radius: 9px;
+            transition: 0.2s;
+        }
+
+        .sidebar-link i {
+            font-size: 18px;
+        }
+
+        .sidebar-link:hover,
+        .sidebar-link.active {
+            background: #eef2ff;
+            color: var(--primary);
+        }
+
+        /* MAIN CONTENT */
+
+        .app-content {
+            flex: 1;
+            min-width: 0;
+            padding: 35px;
+        }
+
+        .page-heading {
+            margin-bottom: 28px;
+        }
+
+        .page-heading h1 {
+            font-size: 28px;
+            font-weight: 800;
+            color: var(--dark);
+        }
+
+        .page-heading p {
+            color: var(--muted);
+            margin-top: 8px;
+        }
+
+        /* SHARED CARDS */
+
+        .app-card {
+            background: var(--white);
+            border: 1px solid var(--border);
+            border-radius: 15px;
+            padding: 24px;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.035);
+            transition: 0.2s ease;
+        }
+
+        .app-card:hover {
+            box-shadow: 0 8px 24px rgba(0,0,0,0.07);
+        }
+
+        /* BUTTONS */
+
+        .btn-primary {
+            background: var(--primary);
+            border-color: var(--primary);
+        }
+
+        .btn-primary:hover {
+            background: var(--primary-dark);
+            border-color: var(--primary-dark);
+        }
+
+        /* FOOTER */
+
+        .app-footer {
+            background: var(--white);
+            border-top: 1px solid var(--border);
+            padding: 18px;
+            text-align: center;
+            color: var(--muted);
+            font-size: 13px;
+        }
+
+        /* RESPONSIVE */
+
+        @media (max-width: 991px) {
+
+            .app-layout {
+                display: block;
+            }
+
+            .app-sidebar {
+                width: 100%;
+                min-width: 100%;
+                border-right: none;
+                border-bottom: 1px solid var(--border);
+                padding: 12px;
+                display: flex;
+                gap: 8px;
+                overflow-x: auto;
+            }
+
+            .sidebar-heading {
+                display: none;
+            }
+
+            .sidebar-link {
+                white-space: nowrap;
+                margin: 0;
+            }
+
+            .app-content {
+                padding: 22px 16px;
+            }
+        }
+
+    </style>
+
+    {% block extra_css %}{% endblock %}
+
+</head>
+
+<body>
+
+    <!-- MAIN NAVBAR -->
+
+    <nav class="navbar navbar-expand-lg main-navbar sticky-top">
+
+        <div class="container-fluid px-lg-4">
+
+            <a class="navbar-brand" href="/">
+                <span class="brand-icon">
+                    <i class="bi bi-stars"></i>
+                </span>
+                Fluency<span>AI</span>
+            </a>
+
+            <button
+                class="navbar-toggler"
+                type="button"
+                data-bs-toggle="collapse"
+                data-bs-target="#moduleNavigation">
+
+                <span class="navbar-toggler-icon"></span>
+
+            </button>
+
+            <div class="collapse navbar-collapse" id="moduleNavigation">
+
+                <ul class="navbar-nav ms-auto align-items-lg-center gap-lg-3">
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="/">
+                            <i class="bi bi-house"></i>
+                            Main Home
+                        </a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="/learning/dashboard">
+                            AI Learning
+                        </a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="/reading">
+                            AI Reading
+                        </a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="/speaking">
+                            AI Speaking
+                        </a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="btn btn-primary btn-sm px-3"
+                           href="/">
+                            <i class="bi bi-robot"></i>
+                            AI Partner
+                        </a>
+                    </li>
+
+                </ul>
+
+            </div>
+
+        </div>
+
+    </nav>
+
+
+    <!-- APPLICATION LAYOUT -->
+
+    <div class="app-layout">
+
+        <!-- SIDEBAR -->
+
+        <aside class="app-sidebar">
+
+            <div>
+
+                <p class="sidebar-heading">
+                    Learning Navigation
+                </p>
+
+                <a
+                    href="/learning/dashboard"
+                    class="sidebar-link {% block dashboard_active %}{% endblock %}">
+
+                    <i class="bi bi-grid"></i>
+                    Dashboard
+
+                </a>
+
+                {% block sidebar_links %}{% endblock %}
+
+                <p class="sidebar-heading mt-4">
+                    Other Modules
+                </p>
+
+                <a href="/reading" class="sidebar-link">
+                    <i class="bi bi-book-half"></i>
+                    AI Reading
+                </a>
+
+                <a href="/speaking" class="sidebar-link">
+                    <i class="bi bi-mic"></i>
+                    AI Speaking
+                </a>
+
+                <a href="/" class="sidebar-link">
+                    <i class="bi bi-chat-dots"></i>
+                    Speaking Partner
+                </a>
+
+            </div>
+
+        </aside>
+
+
+        <!-- PAGE CONTENT -->
+
+        <main class="app-content">
+
+            {% block content %}
+
+            {% endblock %}
+
+        </main>
+
+    </div>
+
+
+    <!-- FOOTER -->
+
+    <footer class="app-footer">
+
+        © 2026 LinguaAI.
+        Learn confidently. Communicate naturally.
+
+    </footer>
+
+
+    <script
+        src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js">
+    </script>
+
+    {% block extra_js %}{% endblock %}
+
+</body>
+
+</html>

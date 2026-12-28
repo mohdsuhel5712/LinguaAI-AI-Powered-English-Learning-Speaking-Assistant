@@ -1,0 +1,63 @@
+
+# ==============================
+# Environment variables & secrets
+# ==============================
+.env
+.env.*
+!.env.example
+secrets/
+credentials.json
+*.pem
+*.key
+
+# ==============================
+# Python environments & cache
+# ==============================
+venv/
+.venv/
+env/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.cache/
+
+# ==============================
+# IDE & OS
+# ==============================
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# ==============================
+# Logs & temporary files
+# ==============================
+*.log
+logs/
+temp/
+tmp/
+
+# ==============================
+# Databases & backups
+# ==============================
+*.db
+*.sqlite3
+*.bak
+*.dump
+
+# ==============================
+# Local AI models & checkpoints
+# ==============================
+models/
+*.pt
+*.pth
+*.bin
+*.safetensors
+
+# ==============================
+# Model training outputs
+# ==============================
+runs/
+wandb/
+*.backup
